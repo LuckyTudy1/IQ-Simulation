@@ -1,0 +1,178 @@
+---
+import { business, telHref } from '../data/business.ts';
+import { navLinks } from '../data/navigation.ts';
+import Icon from './Icon.astro';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="shell footer__inner">
+    <div class="footer__identity">
+      <p class="footer__name">Passfield <em>Stores</em></p>
+      <address class="footer__address">
+        {business.address.lines.join(', ')}
+      </address>
+      <p class="footer__tel">
+        <a href={telHref}>
+          <Icon name="phone" size={16} />
+          {business.telephone.display}
+        </a>
+      </p>
+    </div>
+
+    <nav class="footer__nav" aria-label="Footer">
+      <h2 class="footer__label">Pages</h2>
+      <ul class="footer__list">
+        {
+          navLinks.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                {...link.external
+                  ? { target: '_blank', rel: 'noopener noreferrer' }
+                  : {}}
+              >
+                {link.label}
+                {link.external && <span class="visually-hidden">(opens in a new tab)</span>}
+              </a>
+            </li>
+          ))
+        }
+        <li><a href="/privacy/">Privacy</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__official">
+      <h2 class="footer__label">Official record</h2>
+      <ul class="footer__list">
+        <li>
+          <a
+            href={business.links.foodStandardsAgency}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Food Standards Agency listing
+            <span class="visually-hidden">(opens in a new tab)</span>
+          </a>
+        </li>
+        <li>
+          <a href={business.links.directions} target="_blank" rel="noopener noreferrer">
+            Directions on Google Maps
+            <span class="visually-hidden">(opens in a new tab)</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="shell">
+    <hr class="tear tear--on-green footer__tear" />
+    <div class="footer__base">
+      <p>&copy; {year} Passfield Stores</p>
+      <p class="footer__caveat">
+        Food and product availability changes through the day and from day to day.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    padding-block: clamp(2.75rem, 6vw, 4rem) clamp(2rem, 4vw, 2.5rem);
+    background: var(--green-deep);
+    color: var(--ink-on-green);
+  }
+
+  .footer__inner {
+    display: grid;
+    gap: 2.25rem;
+  }
+
+  @media (min-width: 44rem) {
+    .footer__inner {
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1.2fr);
+      gap: 2.5rem;
+    }
+  }
+
+  .footer__name {
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .footer__name em {
+    font-style: normal;
+    font-weight: 400;
+  }
+
+  .footer__address {
+    max-width: 22ch;
+    margin-top: 0.65rem;
+    font-style: normal;
+    font-size: var(--step--1);
+    line-height: 1.55;
+    color: var(--ink-on-green-muted);
+  }
+
+  .footer__tel {
+    margin-top: 0.75rem;
+  }
+
+  .footer__tel a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2.75rem;
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+  }
+
+  .footer__label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--mustard);
+  }
+
+  .footer__list {
+    display: grid;
+    gap: 0.1rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: var(--step--1);
+  }
+
+  .footer__list a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    color: var(--ink-on-green-muted);
+    text-underline-offset: 0.2em;
+  }
+
+  .footer__list a:hover {
+    color: var(--ink-on-green);
+  }
+
+  .footer__tear {
+    margin-block: 2rem 1.25rem;
+  }
+
+  .footer__base {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4rem 1.5rem;
+    font-size: 0.8125rem;
+    color: var(--ink-on-green-muted);
+  }
+
+  .footer__caveat {
+    max-width: 46ch;
+  }
+</style>

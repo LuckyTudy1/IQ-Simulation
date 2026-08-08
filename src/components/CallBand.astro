@@ -1,0 +1,67 @@
+---
+import { business, telHref } from '../data/business.ts';
+import Icon from './Icon.astro';
+---
+
+<section class="call-band on-green" aria-labelledby="call-band-heading">
+  <div class="shell call-band__inner">
+    <div class="call-band__copy">
+      <p class="eyebrow eyebrow--on-green eyebrow--tight">Before you set off</p>
+      <h2 class="call-band__heading" id="call-band-heading">
+        Want to check what's available?
+      </h2>
+      <p class="call-band__body">
+        Give the shop a quick call before setting off, especially if you have something
+        particular in mind.
+      </p>
+    </div>
+
+    <a class="btn btn--on-green call-band__action" href={telHref}>
+      <Icon name="phone" size={19} />
+      Call {business.telephone.display}
+    </a>
+  </div>
+</section>
+
+<style>
+  .call-band {
+    padding-block: clamp(2.5rem, 6vw, 3.75rem);
+  }
+
+  .call-band__inner {
+    display: grid;
+    gap: 1.75rem;
+    align-items: center;
+  }
+
+  @media (min-width: 52rem) {
+    .call-band__inner {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 3rem;
+    }
+  }
+
+  .call-band__heading {
+    font-size: var(--step-3);
+    max-width: 22ch;
+  }
+
+  .call-band__body {
+    max-width: 46ch;
+    margin-top: 0.85rem;
+    font-size: var(--step-0);
+    color: var(--ink-on-green-muted);
+  }
+
+  .call-band__action {
+    font-size: var(--step-1);
+    padding-inline: 1.75rem;
+    min-height: 3.5rem;
+  }
+
+  @media (max-width: 51.9375rem) {
+    .call-band__action {
+      justify-self: stretch;
+    }
+  }
+</style>

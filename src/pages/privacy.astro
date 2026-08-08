@@ -1,0 +1,94 @@
+---
+import { business } from '../data/business.ts';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Privacy | Passfield Stores"
+  description="How this website handles your information. Passfield Stores' website uses no analytics, no cookies and no tracking; only the embedded Google map loads content from another company."
+  path="/privacy/"
+>
+  <div id="top"></div>
+  <Header />
+
+  <main class="section" id="main">
+    <div class="shell page">
+      <p class="eyebrow">Privacy</p>
+      <h1 class="page__heading">How this website handles your information</h1>
+
+      <div class="prose page__prose">
+        <h2>What this site collects</h2>
+        <p>
+          Nothing. This website has no forms, no sign-ups, no accounts and no shopping
+          basket. It does not use analytics, advertising tags or tracking cookies, and it
+          sets no cookies of its own.
+        </p>
+
+        <h2>The map on the Visit page</h2>
+        <p>
+          The Visit section includes a map provided by Google. When that map loads, your
+          browser contacts Google's servers, and Google may set cookies or record your IP
+          address under its own privacy policy — the same as if you had opened Google Maps
+          directly. If you would rather not load it, use the telephone number or the written
+          address instead; everything you need to find the shop is written on the page.
+        </p>
+
+        <h2>Links to other websites</h2>
+        <p>
+          Links to Facebook, Google Maps and the Food Standards Agency open those companies'
+          own websites, which handle your information under their own policies.
+        </p>
+
+        <h2>Getting in touch</h2>
+        <p>
+          If you have a question about this website or about information held by the shop,
+          please ring {business.telephone.display} or call in at {business.address.street},
+          {business.address.locality}, {business.address.postcode}.
+        </p>
+      </div>
+
+      <p class="page__back"><a href="/">Back to the main page</a></p>
+    </div>
+  </main>
+
+  <Footer />
+</Base>
+
+<style>
+  .page {
+    max-width: 46rem;
+  }
+
+  .page__heading {
+    font-size: var(--step-4);
+    color: var(--green);
+  }
+
+  .page__prose {
+    margin-top: 2rem;
+    color: var(--ink-muted);
+  }
+
+  .page__prose h2 {
+    margin-top: 2.25rem;
+    margin-bottom: 0.6rem;
+    font-size: var(--step-2);
+    color: var(--green);
+  }
+
+  .page__prose h2:first-child {
+    margin-top: 0;
+  }
+
+  .page__back {
+    margin-top: 2.5rem;
+    font-weight: 600;
+  }
+
+  .page__back a {
+    color: var(--green);
+    text-underline-offset: 0.2em;
+  }
+</style>

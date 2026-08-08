@@ -1,0 +1,202 @@
+---
+import { business, telHref } from '../data/business.ts';
+import HoursTable from './HoursTable.astro';
+import Icon from './Icon.astro';
+
+const mapQuery = encodeURIComponent(`${business.name}, ${business.address.oneLine}`);
+const mapEmbed = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
+---
+
+<section class="section visit" id="visit" aria-labelledby="visit-heading">
+  <div class="shell">
+    <div class="visit__intro">
+      <p class="eyebrow">Visit</p>
+      <h2 class="visit__heading" id="visit-heading">Find us on Passfield Road</h2>
+    </div>
+
+    <div class="visit__grid">
+      <div class="visit__details">
+        <address class="address">
+          <span class="address__name">{business.name}</span>
+          {business.address.lines.map((line) => <span class="address__line">{line}</span>)}
+        </address>
+
+        <p class="visit__tel">
+          <a href={telHref}>
+            <Icon name="phone" size={20} />
+            <span class="tnum">{business.telephone.display}</span>
+          </a>
+        </p>
+
+        <div class="btn-row visit__actions">
+          <a class="btn btn--call" href={telHref}>
+            <Icon name="phone" size={18} />
+            Call the shop
+          </a>
+          <a
+            class="btn btn--ghost"
+            href={business.links.directions}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Icon name="pin" size={18} />
+            Get directions
+            <span class="visually-hidden">(opens Google Maps in a new tab)</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="visit__hours">
+        <HoursTable />
+      </div>
+
+      <div class="visit__map">
+        <div class="map">
+          <iframe
+            class="map__frame"
+            src={mapEmbed}
+            title={`Google Maps showing the location of ${business.name} on ${business.address.street}, ${business.address.postcode}`}
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+        <p class="map__fallback">
+          <a href={business.links.directions} target="_blank" rel="noopener noreferrer"
+            >Open {business.name} in Google Maps<Icon name="external" size={14} /><span
+              class="visually-hidden">(opens in a new tab)</span
+            ></a
+          >
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .visit {
+    background: var(--paper-deep);
+  }
+
+  .visit__heading {
+    font-size: var(--step-4);
+    color: var(--green);
+  }
+
+  .visit__grid {
+    display: grid;
+    gap: clamp(2rem, 5vw, 3.5rem);
+    margin-top: clamp(2rem, 5vw, 3rem);
+    align-items: start;
+  }
+
+  /*
+    On wide screens the hours card occupies a full-height right-hand column and
+    the map fills the space beneath the address, rather than leaving a hole
+    under the buttons. On narrow screens the DOM order takes over: address,
+    hours, then map.
+  */
+  @media (min-width: 56rem) {
+    .visit__grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 23rem);
+      grid-template-areas:
+        'details hours'
+        'map hours';
+      grid-template-rows: auto 1fr;
+      row-gap: clamp(1.75rem, 4vw, 2.5rem);
+    }
+
+    .visit__details {
+      grid-area: details;
+    }
+
+    .visit__hours {
+      grid-area: hours;
+    }
+
+    .visit__map {
+      grid-area: map;
+    }
+  }
+
+  .address {
+    display: grid;
+    gap: 0.1rem;
+    font-style: normal;
+    font-size: var(--step-1);
+    line-height: 1.45;
+    color: var(--ink-muted);
+  }
+
+  .address__name {
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--green);
+    margin-bottom: 0.35rem;
+  }
+
+  .visit__tel {
+    margin-top: 1.5rem;
+  }
+
+  .visit__tel a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-display);
+    font-size: var(--step-3);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--red);
+    text-decoration: none;
+  }
+
+  .visit__tel a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .visit__actions {
+    margin-top: 1.75rem;
+  }
+
+  /* ------------------------------------------------------------------ map -- */
+
+  .map {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--paper);
+    border: 1px solid var(--paper-edge);
+    border-radius: var(--radius);
+  }
+
+  @media (min-width: 56rem) {
+    .map {
+      aspect-ratio: 16 / 9;
+    }
+  }
+
+  .map__frame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .map__fallback {
+    margin-top: 0.85rem;
+    font-size: var(--step--1);
+    font-weight: 600;
+  }
+
+  .map__fallback a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    color: var(--green);
+    text-underline-offset: 0.2em;
+  }
+</style>

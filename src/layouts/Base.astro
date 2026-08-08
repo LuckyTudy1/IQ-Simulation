@@ -1,0 +1,80 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
+import { business } from '../data/business.ts';
+import { buildLocalBusinessSchema } from '../lib/structuredData.ts';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Path relative to the site root, e.g. "/" or "/privacy/". */
+  path?: string;
+}
+
+const { title, description, path = '/' } = Astro.props;
+
+const canonical = new URL(path, business.siteUrl).href;
+const schema = buildLocalBusinessSchema(business);
+
+/*
+  A social sharing image is only referenced once a genuine one exists. An
+  invented photograph of the shop would be a fabrication, so until the owner
+  supplies one the page simply shares without an image.
+  See IMAGE-GUIDE.md for the specification.
+*/
+const ogImageFile = 'og-image.jpg';
+const hasOgImage = existsSync(join(process.cwd(), 'public', ogImageFile));
+const ogImage = hasOgImage ? new URL(`/${ogImageFile}`, business.siteUrl).href : null;
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+
+    <link
+      rel="preload"
+      href="/fonts/source-sans-3-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/fraunces-latin-wght.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+    <meta name="theme-color" content="#173d32" />
+    <!--
+      A typographic placeholder mark. If the shop has an existing logo, replace
+      favicon.svg with it rather than keeping this.
+    -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={business.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_GB" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} is:inline />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <slot />
+  </body>
+</html>

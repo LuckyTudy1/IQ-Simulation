@@ -1,0 +1,156 @@
+---
+/**
+ * Renders a photograph if one has been supplied, and a designed holding panel
+ * if it has not. The panel is deliberately typographic — it reads as an
+ * editorial caption, never as a stand-in photograph and never as a grey
+ * developer placeholder.
+ */
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
+import { photos } from '../data/photos.ts';
+import type { PhotoName } from '../data/photos.ts';
+
+interface Props {
+  name: PhotoName;
+  /** Set on the hero image only; everything else loads lazily. */
+  priority?: boolean;
+  /** Passed to the `sizes` attribute so browsers pick sensible candidates. */
+  sizes?: string;
+  /**
+   * Holding-panel colouring. Alternating the two keeps the page from becoming
+   * a stack of identical green blocks while the photographs are outstanding.
+   * Has no effect once a real photograph is supplied.
+   */
+  tone?: 'dark' | 'light';
+  /**
+   * Where the holding caption sits. Bottom reads like a printed image caption
+   * and is the default; the hero uses top because the hours ticket overlaps
+   * the bottom-left corner.
+   */
+  align?: 'top' | 'bottom';
+  class?: string;
+}
+
+const {
+  name,
+  priority = false,
+  sizes = '100vw',
+  tone = 'dark',
+  align = 'bottom',
+  class: className,
+} = Astro.props;
+
+const slot = photos[name];
+const src = `/images/${slot.file}`;
+const hasPhoto = existsSync(join(process.cwd(), 'public', 'images', slot.file));
+const ratio = `${slot.ratio[0]} / ${slot.ratio[1]}`;
+---
+
+<figure
+  class:list={[
+    'photo',
+    !hasPhoto && 'photo--holding',
+    !hasPhoto && `photo--${tone}`,
+    !hasPhoto && `photo--align-${align}`,
+    className,
+  ]}
+  style={`--photo-ratio: ${ratio};`}
+>
+  {
+    hasPhoto ? (
+      <img
+        src={src}
+        alt={slot.alt}
+        width={slot.minWidth}
+        height={slot.minHeight}
+        sizes={sizes}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding={priority ? 'sync' : 'async'}
+        fetchpriority={priority ? 'high' : 'auto'}
+      />
+    ) : (
+      <div class="photo__holding">
+        <span class="photo__mark" aria-hidden="true" />
+        <p class="photo__subject">{slot.subject}</p>
+      </div>
+    )
+  }
+</figure>
+
+<style>
+  .photo {
+    position: relative;
+    aspect-ratio: var(--photo-ratio);
+    overflow: hidden;
+    background: var(--paper-deep);
+    border-radius: var(--radius);
+  }
+
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /*
+    The holding panel: printed paper with a mustard counter-ticket mark and the
+    subject set in the display face. It reads as something the shop would print,
+    never as a photograph and never as a missing asset.
+
+    Content sits at the top so the hero's overlapping hours ticket, which lands
+    bottom-left, cannot cover the caption.
+  */
+  .photo--holding {
+    --holding-ink: var(--ink-on-green);
+    --holding-line: rgb(244 238 223 / 16%);
+    background:
+      repeating-linear-gradient(
+        135deg,
+        rgb(244 238 223 / 3.5%) 0 2px,
+        transparent 2px 9px
+      ),
+      var(--green);
+    color: var(--holding-ink);
+  }
+
+  .photo--light {
+    --holding-ink: var(--green);
+    --holding-line: var(--paper-edge);
+    background:
+      repeating-linear-gradient(135deg, rgb(36 33 28 / 3%) 0 2px, transparent 2px 9px),
+      var(--paper);
+  }
+
+  .photo__holding {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: clamp(1.25rem, 4%, 2rem);
+    box-shadow: inset 0 0 0 1px var(--holding-line);
+  }
+
+  .photo--align-bottom .photo__holding {
+    justify-content: flex-end;
+  }
+
+  .photo--align-top .photo__holding {
+    justify-content: flex-start;
+  }
+
+  .photo__mark {
+    width: 2.75rem;
+    height: 3px;
+    background: var(--mustard);
+  }
+
+  .photo__subject {
+    margin-top: 1.1rem;
+    max-width: 18ch;
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+</style>
