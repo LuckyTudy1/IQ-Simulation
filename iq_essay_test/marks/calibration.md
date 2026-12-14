@@ -78,3 +78,44 @@ No script in the sample was an exact fit for the following; at the boundaries ex
 | E-UOBRD | 10 | 13 | 8 | 7 | 7 | 45 | A* |
 | E-ROOOB | 4 | 4 | 4 | 4 | 4 | 20 | D |
 | E-GQO67 | 9 | 12 | 9 | 7 | 6 | 43 | A |
+
+
+## Drift check log (appended by the orchestrator after all marking was complete)
+
+Five earlier scripts (non-anchor, ≥100 words) were re-marked blind by the examiner of the batch containing script positions 200, 400, 600, 800 and 1000 in order.txt.
+
+| Checkpoint batch | Essay ID | Original total | Re-mark total | Difference | Per-criterion diff (A,B,C,D,E) |
+|---|---|---|---|---|---|
+| 06 | E-DE4M6 | 39 | 38 | -1 | [0, 0, -1, 0, 0] |
+| 06 | E-WU652 | 36 | 37 | +1 | [0, 0, 1, 0, 0] |
+| 06 | E-NKSF4 | 46 | 47 | +1 | [0, 1, 0, 0, 0] |
+| 06 | E-AVH1I | 18 | 17 | -1 | [0, 0, -1, 0, 0] |
+| 06 | E-NJLKX | 29 | 26 | -3 | [0, -1, 0, -1, -1] |
+| 12 | E-AA7H7 | 33 | 33 | +0 | [0, 0, 0, 0, 0] |
+| 12 | E-2TN7T | 36 | 35 | -1 | [0, -1, 0, 1, -1] |
+| 12 | E-CC4XH | 27 | 27 | +0 | [0, 0, 0, 0, 0] |
+| 12 | E-OMNEL | 46 | 47 | +1 | [0, 1, 0, 0, 0] |
+| 12 | E-CPS50 | 17 | 17 | +0 | [0, 0, 0, 0, 0] |
+| 18 | E-11Z14 | 30 | 28 | -2 | [0, 0, -1, -1, 0] |
+| 18 | E-LGSRI | 32 | 31 | -1 | [0, -1, 0, 0, 0] |
+| 18 | E-SB7X6 | 23 | 26 | +3 | [1, 1, 0, 0, 1] |
+| 18 | E-8WAVA | 28 | 33 | +5 | [1, 1, 1, 1, 1] |
+| 18 | E-OW9Y1 | 23 | 23 | +0 | [0, 0, 0, 0, 0] |
+| 24 | E-PTHDP | 30 | 36 | +6 | [1, 2, 1, 1, 1] |
+| 24 | E-6IZED | 35 | 34 | -1 | [0, -1, 0, 0, 0] |
+| 24 | E-UHPTH | 44 | 41 | -3 | [-1, -1, -1, 0, 0] |
+| 24 | E-94DFR | 45 | 42 | -3 | [-1, -1, 0, -1, 0] |
+| 24 | E-8B6PJ | 44 | 43 | -1 | [0, 0, 0, -1, 0] |
+| 29 | E-2CDXS | 23 | 24 | +1 | [0, 0, 0, 1, 0] |
+| 29 | E-P5BX9 | 22 | 21 | -1 | [0, -1, 0, 0, 0] |
+| 29 | E-HJWTV | 38 | 37 | -1 | [0, -1, 0, 0, 0] |
+| 29 | E-OD4K7 | 46 | 46 | +0 | [0, 0, 0, 0, 0] |
+| 29 | E-3N74W | 17 | 19 | +2 | [0, 0, 0, 1, 1] |
+
+Mean difference +0.04; mean absolute difference 1.56; 23/25 within ±3.
+
+**Differences over 3 marks (logged):**
+- E-8WAVA (checkpoint batch 18): 28 → 33 (+5); the later examiner scored it higher on every criterion.
+- E-PTHDP (checkpoint batch 24): 30 → 36 (+6); the later examiner scored it higher on every criterion.
+
+No systematic drift: signed differences average out near zero and the two large gaps are in opposite batches/no trend by checkpoint position. Marks were not altered.

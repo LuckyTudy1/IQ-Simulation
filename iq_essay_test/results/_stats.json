@@ -1,0 +1,689 @@
+{
+ "corr": {
+  "A_response": {
+   "pearson": 0.963913407466923,
+   "spearman": 0.9653024934982796
+  },
+  "B_argument": {
+   "pearson": 0.9582277915443707,
+   "spearman": 0.9649324326517348
+  },
+  "C_evidence": {
+   "pearson": 0.9416956821231373,
+   "spearman": 0.9442762539631678
+  },
+  "D_structure": {
+   "pearson": 0.9430799193734521,
+   "spearman": 0.9518848200195361
+  },
+  "E_expression": {
+   "pearson": 0.9633527783568845,
+   "spearman": 0.9628305507243486
+  },
+  "total": {
+   "pearson": 0.9657864181576665,
+   "spearman": 0.9690332300387501
+  }
+ },
+ "bands": [
+  {
+   "band": "1\u201319",
+   "n": 131,
+   "mean": 0.01,
+   "median": 0.0,
+   "sd": 0.09,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "band": "20\u201334",
+   "n": 107,
+   "mean": 2.94,
+   "median": 3.0,
+   "sd": 1.1,
+   "min": 0,
+   "max": 7
+  },
+  {
+   "band": "35\u201349",
+   "n": 93,
+   "mean": 8.09,
+   "median": 9.0,
+   "sd": 3.11,
+   "min": 0,
+   "max": 17
+  },
+  {
+   "band": "50\u201369",
+   "n": 162,
+   "mean": 19.79,
+   "median": 20.0,
+   "sd": 4.52,
+   "min": 4,
+   "max": 29
+  },
+  {
+   "band": "70\u201384",
+   "n": 116,
+   "mean": 26.59,
+   "median": 27.0,
+   "sd": 4.23,
+   "min": 17,
+   "max": 37
+  },
+  {
+   "band": "85\u201399",
+   "n": 96,
+   "mean": 31.71,
+   "median": 32.0,
+   "sd": 4.59,
+   "min": 22,
+   "max": 43
+  },
+  {
+   "band": "100\u2013114",
+   "n": 110,
+   "mean": 36.22,
+   "median": 37.0,
+   "sd": 4.65,
+   "min": 20,
+   "max": 45
+  },
+  {
+   "band": "115\u2013129",
+   "n": 110,
+   "mean": 40.67,
+   "median": 41.0,
+   "sd": 3.56,
+   "min": 28,
+   "max": 47
+  },
+  {
+   "band": "130\u2013140",
+   "n": 75,
+   "mean": 44.81,
+   "median": 46.0,
+   "sd": 3.14,
+   "min": 28,
+   "max": 48
+  }
+ ],
+ "band_criteria": [
+  {
+   "band": "1\u201319",
+   "A_response": 0.01,
+   "B_argument": 0.0,
+   "C_evidence": 0.0,
+   "D_structure": 0.0,
+   "E_expression": 0.0
+  },
+  {
+   "band": "20\u201334",
+   "A_response": 0.93,
+   "B_argument": 0.76,
+   "C_evidence": 0.31,
+   "D_structure": 0.01,
+   "E_expression": 0.93
+  },
+  {
+   "band": "35\u201349",
+   "A_response": 2.09,
+   "B_argument": 1.74,
+   "C_evidence": 1.81,
+   "D_structure": 0.68,
+   "E_expression": 1.77
+  },
+  {
+   "band": "50\u201369",
+   "A_response": 4.36,
+   "B_argument": 4.39,
+   "C_evidence": 4.22,
+   "D_structure": 3.54,
+   "E_expression": 3.28
+  },
+  {
+   "band": "70\u201384",
+   "A_response": 5.75,
+   "B_argument": 6.08,
+   "C_evidence": 5.44,
+   "D_structure": 5.16,
+   "E_expression": 4.16
+  },
+  {
+   "band": "85\u201399",
+   "A_response": 6.68,
+   "B_argument": 7.71,
+   "C_evidence": 6.21,
+   "D_structure": 5.95,
+   "E_expression": 5.17
+  },
+  {
+   "band": "100\u2013114",
+   "A_response": 7.53,
+   "B_argument": 9.25,
+   "C_evidence": 6.97,
+   "D_structure": 6.56,
+   "E_expression": 5.91
+  },
+  {
+   "band": "115\u2013129",
+   "A_response": 8.57,
+   "B_argument": 10.97,
+   "C_evidence": 7.51,
+   "D_structure": 7.13,
+   "E_expression": 6.49
+  },
+  {
+   "band": "130\u2013140",
+   "A_response": 9.64,
+   "B_argument": 12.73,
+   "C_evidence": 7.83,
+   "D_structure": 7.67,
+   "E_expression": 6.95
+  }
+ ],
+ "grades_by_band": [
+  {
+   "band": "1\u201319",
+   "A*": 0,
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "U": 131
+  },
+  {
+   "band": "20\u201334",
+   "A*": 0,
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 0,
+   "U": 107
+  },
+  {
+   "band": "35\u201349",
+   "A*": 0,
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0,
+   "E": 3,
+   "U": 90
+  },
+  {
+   "band": "50\u201369",
+   "A*": 0,
+   "A": 0,
+   "B": 0,
+   "C": 18,
+   "D": 64,
+   "E": 72,
+   "U": 8
+  },
+  {
+   "band": "70\u201384",
+   "A*": 0,
+   "A": 0,
+   "B": 14,
+   "C": 60,
+   "D": 33,
+   "E": 9,
+   "U": 0
+  },
+  {
+   "band": "85\u201399",
+   "A*": 0,
+   "A": 9,
+   "B": 46,
+   "C": 30,
+   "D": 11,
+   "E": 0,
+   "U": 0
+  },
+  {
+   "band": "100\u2013114",
+   "A*": 4,
+   "A": 48,
+   "B": 41,
+   "C": 14,
+   "D": 3,
+   "E": 0,
+   "U": 0
+  },
+  {
+   "band": "115\u2013129",
+   "A*": 26,
+   "A": 69,
+   "B": 13,
+   "C": 2,
+   "D": 0,
+   "E": 0,
+   "U": 0
+  },
+  {
+   "band": "130\u2013140",
+   "A*": 61,
+   "A": 12,
+   "B": 1,
+   "C": 1,
+   "D": 0,
+   "E": 0,
+   "U": 0
+  }
+ ],
+ "grade_totals": {
+  "U": 336,
+  "A": 138,
+  "C": 125,
+  "B": 115,
+  "D": 111,
+  "A*": 91,
+  "E": 84
+ },
+ "effort_resid": [
+  {
+   "effort": "low",
+   "count": 204,
+   "mean": -3.27
+  },
+  {
+   "effort": "medium",
+   "count": 542,
+   "mean": 0.2
+  },
+  {
+   "effort": "high",
+   "count": 254,
+   "mean": 1.33
+  }
+ ],
+ "edu_resid": [
+  {
+   "education": "none",
+   "count": 208,
+   "mean": 0.05
+  },
+  {
+   "education": "left school early",
+   "count": 142,
+   "mean": -0.49
+  },
+  {
+   "education": "GCSEs",
+   "count": 173,
+   "mean": -1.02
+  },
+  {
+   "education": "A-levels",
+   "count": 132,
+   "mean": -0.79
+  },
+  {
+   "education": "degree",
+   "count": 152,
+   "mean": 0.04
+  },
+  {
+   "education": "postgrad",
+   "count": 193,
+   "mean": 0.57
+  }
+ ],
+ "interest_resid": [
+  {
+   "interest": "low",
+   "count": 327,
+   "mean": -1.08
+  },
+  {
+   "interest": "medium",
+   "count": 432,
+   "mean": -0.17
+  },
+  {
+   "interest": "high",
+   "count": 241,
+   "mean": 0.83
+  }
+ ],
+ "effort_by_band": [
+  {
+   "band": "70\u201384",
+   "low": 23.0,
+   "medium": 27.1,
+   "high": 28.4
+  },
+  {
+   "band": "85\u201399",
+   "low": 27.2,
+   "medium": 32.3,
+   "high": 33.9
+  },
+  {
+   "band": "100\u2013114",
+   "low": 29.8,
+   "medium": 37.3,
+   "high": 38.4
+  },
+  {
+   "band": "115\u2013129",
+   "low": 37.6,
+   "medium": 41.6,
+   "high": 41.9
+  },
+  {
+   "band": "130\u2013140",
+   "low": 42.1,
+   "medium": 45.5,
+   "high": 45.9
+  }
+ ],
+ "edu_by_band": [
+  {
+   "band": "70\u201384",
+   "none": 28.5,
+   "left school early": 23.0,
+   "GCSEs": 25.6,
+   "A-levels": 27.5,
+   "degree": 27.4,
+   "postgrad": 30.3
+  },
+  {
+   "band": "85\u201399",
+   "none": NaN,
+   "left school early": 28.5,
+   "GCSEs": 28.7,
+   "A-levels": 31.4,
+   "degree": 33.0,
+   "postgrad": 33.3
+  },
+  {
+   "band": "100\u2013114",
+   "none": NaN,
+   "left school early": 33.0,
+   "GCSEs": 32.6,
+   "A-levels": 34.8,
+   "degree": 36.2,
+   "postgrad": 38.6
+  },
+  {
+   "band": "115\u2013129",
+   "none": NaN,
+   "left school early": 39.0,
+   "GCSEs": 38.8,
+   "A-levels": 38.8,
+   "degree": 40.0,
+   "postgrad": 41.6
+  },
+  {
+   "band": "130\u2013140",
+   "none": NaN,
+   "left school early": NaN,
+   "GCSEs": 46.0,
+   "A-levels": 43.5,
+   "degree": 44.1,
+   "postgrad": 45.0
+  }
+ ],
+ "ols": {
+  "const": -8.729,
+  "iq": 0.341,
+  "eff_med": 3.663,
+  "eff_high": 4.764,
+  "int_med": 1.073,
+  "int_high": 2.049,
+  "edu": 1.019,
+  "age": 0.0,
+  "R2": 0.95
+ },
+ "r2_iq_only": 0.933,
+ "ols_iq70plus": {
+  "const": -2.466,
+  "iq": 0.262,
+  "eff_med": 4.551,
+  "eff_high": 6.092,
+  "int_med": 1.507,
+  "int_high": 2.978,
+  "edu": 1.401,
+  "age": -0.004
+ },
+ "corr_iq70plus": {
+  "pearson": 0.8409150307621054,
+  "spearman": 0.8520424538474236
+ },
+ "surprises": [
+  {
+   "essay_id": "E-VXSN7",
+   "iq": 138,
+   "age": 66,
+   "education": "degree",
+   "effort": "low",
+   "interest": "low",
+   "total": 28,
+   "grade": "C",
+   "expected": 46.0,
+   "resid": -18.0,
+   "judge_comment": "Clear agreeing position with reservations; relevant examples in entertainment, news and elderly care, but short and reasoning fairly simple."
+  },
+  {
+   "essay_id": "E-AQL06",
+   "iq": 65,
+   "age": 60,
+   "education": "left school early",
+   "effort": "low",
+   "interest": "medium",
+   "total": 4,
+   "grade": "U",
+   "expected": 22.0,
+   "resid": -18.0,
+   "judge_comment": "Brief agreement citing a few everyday conveniences; on topic but undeveloped, no counter-argument and no structure."
+  },
+  {
+   "essay_id": "E-3M3FQ",
+   "iq": 106,
+   "age": 56,
+   "education": "degree",
+   "effort": "low",
+   "interest": "low",
+   "total": 20,
+   "grade": "D",
+   "expected": 37.0,
+   "resid": -17.0,
+   "judge_comment": "Short four-area response with simple good and bad points and general examples; basic structure, conclusion states mixed view only."
+  },
+  {
+   "essay_id": "E-MSTP3",
+   "iq": 111,
+   "age": 18,
+   "education": "A-levels",
+   "effort": "low",
+   "interest": "low",
+   "total": 21,
+   "grade": "D",
+   "expected": 38.0,
+   "resid": -17.0,
+   "judge_comment": "Clear but informal mixed-bag position over three areas with simple balanced points and general examples; undeveloped reasoning and frequent errors."
+  },
+  {
+   "essay_id": "E-73UAA",
+   "iq": 114,
+   "age": 42,
+   "education": "GCSEs",
+   "effort": "low",
+   "interest": "medium",
+   "total": 25,
+   "grade": "D",
+   "expected": 38.0,
+   "resid": -13.0,
+   "judge_comment": "Short but clear intro, two areas with a specific workplace example and some balance; reasoning stays simple and conclusion is generic."
+  },
+  {
+   "essay_id": "E-5YHP5",
+   "iq": 131,
+   "age": 68,
+   "education": "postgrad",
+   "effort": "low",
+   "interest": "high",
+   "total": 32,
+   "grade": "B",
+   "expected": 45.0,
+   "resid": -13.0,
+   "judge_comment": "Opens by questioning the neatness of the statement, handles environment and shopping with counter-points; health under-developed and examples fairly general."
+  },
+  {
+   "essay_id": "E-4EOYF",
+   "iq": 59,
+   "age": 41,
+   "education": "A-levels",
+   "effort": "low",
+   "interest": "medium",
+   "total": 5,
+   "grade": "U",
+   "expected": 18.0,
+   "resid": -13.0,
+   "judge_comment": "Very brief disagreement supported by one personal anecdote and a passing remark on cars; barely developed, no structure, errors throughout."
+  },
+  {
+   "essay_id": "E-J0N06",
+   "iq": 125,
+   "age": 68,
+   "education": "degree",
+   "effort": "low",
+   "interest": "low",
+   "total": 29,
+   "grade": "C",
+   "expected": 42.0,
+   "resid": -13.0,
+   "judge_comment": "Short but clear partial agreement with specific generational examples across care and travel; counterpoints noted though weighing is brief."
+  },
+  {
+   "essay_id": "E-JA0BO",
+   "iq": 85,
+   "age": 37,
+   "education": "degree",
+   "effort": "high",
+   "interest": "medium",
+   "total": 40,
+   "grade": "A",
+   "expected": 29.0,
+   "resid": 11.0,
+   "judge_comment": "Balanced, well-evidenced across communication, food and social media; personal and green revolution examples drive points, with some weighing and a qualified verdict on what matters."
+  },
+  {
+   "essay_id": "E-DMRKS",
+   "iq": 110,
+   "age": 33,
+   "education": "postgrad",
+   "effort": "low",
+   "interest": "low",
+   "total": 27,
+   "grade": "C",
+   "expected": 38.0,
+   "resid": -11.0,
+   "judge_comment": "Three areas with some counter-points and relevant examples; position mixed and clear but weighing is thin and tone is casual."
+  }
+ ],
+ "zeros": {
+  "n": 139,
+  "iq_min": 1,
+  "iq_max": 35,
+  "by_band": {
+   "1\u201319": 130,
+   "20\u201334": 8,
+   "35\u201349": 1,
+   "50\u201369": 0,
+   "70\u201384": 0,
+   "85\u201399": 0,
+   "100\u2013114": 0,
+   "115\u2013129": 0,
+   "130\u2013140": 0
+  },
+  "nonzero_below_20": 1,
+  "n_below_20": 131,
+  "zero_iq_ge_20": [
+   {
+    "essay_id": "E-R0FM2",
+    "iq": 21,
+    "total": 0
+   },
+   {
+    "essay_id": "E-485W6",
+    "iq": 22,
+    "total": 0
+   },
+   {
+    "essay_id": "E-EMU52",
+    "iq": 22,
+    "total": 0
+   },
+   {
+    "essay_id": "E-PPQNO",
+    "iq": 22,
+    "total": 0
+   },
+   {
+    "essay_id": "E-4B9UO",
+    "iq": 23,
+    "total": 0
+   },
+   {
+    "essay_id": "E-Y3X80",
+    "iq": 24,
+    "total": 0
+   },
+   {
+    "essay_id": "E-CYZ7S",
+    "iq": 27,
+    "total": 0
+   },
+   {
+    "essay_id": "E-W7SFQ",
+    "iq": 33,
+    "total": 0
+   },
+   {
+    "essay_id": "E-PJ1TV",
+    "iq": 35,
+    "total": 0
+   }
+  ]
+ },
+ "max_total": 48,
+ "min_nonzero_iq_gt0": 16,
+ "top_iq_for_each_total_ge_44": [
+  {
+   "essay_id": "E-2HPNW",
+   "iq": 105,
+   "total": 44
+  },
+  {
+   "essay_id": "E-7OODG",
+   "iq": 109,
+   "total": 45
+  },
+  {
+   "essay_id": "E-FBQNJ",
+   "iq": 109,
+   "total": 44
+  },
+  {
+   "essay_id": "E-G4OK2",
+   "iq": 109,
+   "total": 44
+  },
+  {
+   "essay_id": "E-0W1DS",
+   "iq": 118,
+   "total": 46
+  }
+ ],
+ "a_star_iq_range": [
+  105,
+  140,
+  91
+ ],
+ "iq_at_first_nonzero_rate": null
+}
