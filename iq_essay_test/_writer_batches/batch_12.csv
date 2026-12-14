@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-48A54,19,28,none,medium,high,mixed,work and jobs / shopping and money / farming and food,a sweeping claim about the past
+E-ICW8V,88,20,A-levels,low,high,mixed,war and weapons / transport and travel / the environment,straight into one example
+E-Z9UR7,62,23,A-levels,medium,low,mixed,"communication / phones / the environment / crime, privacy and surveillance",a sweeping claim about the past
+E-Q2Y4P,17,58,none,medium,medium,mixed,"crime, privacy and surveillance / sport / health and medicine",straight into one example
+E-7TCOZ,26,24,none,medium,high,mixed,sport / the environment / work and jobs,a sweeping claim about the past
+E-W6ET3,57,29,degree,medium,medium,disagree,"war and weapons / crime, privacy and surveillance / work and jobs",a question to the reader
+E-DA9WH,109,54,postgrad,high,medium,mixed,"work and jobs / war and weapons / crime, privacy and surveillance",a question to the reader
+E-RGIFL,18,67,none,low,high,mixed,"social media and mental health / crime, privacy and surveillance / friendships and family",an everyday scene
+E-EWPGV,69,34,left school early,medium,medium,mixed,"crime, privacy and surveillance / elderly people and care / the environment",a statistic or fact (possibly vague)
+E-7ZWW5,91,36,degree,medium,medium,mixed,war and weapons / work and jobs / politics and news,a statistic or fact (possibly vague)
+E-5TQ9D,41,19,A-levels,high,low,mixed,transport and travel / shopping and money / entertainment and gaming,a definition of technology
+E-EU4L5,93,31,postgrad,low,low,mixed,education and schools / friendships and family / the environment,a question to the reader
+E-4HW43,128,30,postgrad,low,medium,agree,education and schools / communication / phones / sport,a definition of technology
+E-SK359,92,37,postgrad,medium,medium,disagree,transport and travel / communication / phones / friendships and family,a personal anecdote
+E-L8Z7I,16,59,none,medium,low,mixed,work and jobs / sport / the environment,an everyday scene
+E-8SY2M,19,66,none,high,medium,mixed,communication / phones / social media and mental health / education and schools,a definition of technology
+E-299PG,1,20,none,low,medium,mixed,"health and medicine / sport / crime, privacy and surveillance",a concession before the opinion
+E-TV82D,63,23,A-levels,medium,low,disagree,elderly people and care / communication / phones / shopping and money,a personal anecdote
+E-LXJ6Y,10,27,none,low,low,mixed,work and jobs / social media and mental health / education and schools,a comparison with how things used to be
+E-PDZUI,123,35,postgrad,high,high,mixed,education and schools / politics and news / transport and travel,a question to the reader
+E-F6WDG,26,68,none,high,low,mixed,sport / health and medicine / elderly people and care,a comparison with how things used to be
+E-OMXJF,24,61,GCSEs,medium,high,agree,social media and mental health / the environment / health and medicine,a comparison with how things used to be
+E-LRR2J,114,66,A-levels,medium,medium,mixed,entertainment and gaming / politics and news / communication / phones,a blunt one-line opinion
+E-PPQNO,22,52,none,low,medium,mixed,entertainment and gaming / sport / politics and news,a short quote-like saying or common phrase
+E-IMY96,11,27,left school early,high,medium,mixed,farming and food / shopping and money / transport and travel,straight into one example

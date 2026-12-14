@@ -1,0 +1,1001 @@
+essay_id,iq,age,education,effort,interest
+E-3RMHV,64,51,left school early,medium,high
+E-J4OGW,32,44,none,high,low
+E-LMVV4,82,48,left school early,medium,medium
+E-818YO,98,40,A-levels,high,medium
+E-11Z14,87,17,GCSEs,medium,high
+E-HQQ2N,83,36,postgrad,medium,medium
+E-HVVZB,98,60,postgrad,low,high
+E-QF8YL,114,52,GCSEs,medium,low
+E-9ZQFZ,125,27,degree,high,medium
+E-EXZGV,122,46,postgrad,medium,low
+E-K1SD7,49,27,GCSEs,high,high
+E-2EFUJ,56,62,none,high,high
+E-QX653,131,47,degree,medium,high
+E-B3EU1,95,27,degree,high,medium
+E-L1A5P,92,68,left school early,medium,medium
+E-XAU7M,43,20,left school early,medium,high
+E-4Z860,88,45,degree,medium,low
+E-4DAKF,34,36,left school early,medium,medium
+E-H8YZW,49,38,left school early,low,low
+E-NN1GN,72,19,A-levels,medium,low
+E-KHXCY,110,44,postgrad,medium,low
+E-4EOYF,59,41,A-levels,low,medium
+E-DOOB7,38,59,GCSEs,low,medium
+E-MZSDP,90,41,degree,low,low
+E-IFI03,28,23,GCSEs,high,high
+E-TKECT,137,19,A-levels,high,medium
+E-VXSN7,138,66,degree,low,low
+E-2AOFJ,129,61,degree,high,low
+E-TOPS2,68,36,GCSEs,high,high
+E-WS97X,30,31,none,low,high
+E-9O2XZ,65,31,degree,medium,high
+E-ROOOB,73,44,GCSEs,low,medium
+E-TP6RD,38,31,GCSEs,high,high
+E-GLI4U,115,21,degree,low,medium
+E-MKZBO,7,19,left school early,high,medium
+E-HZN3M,28,55,GCSEs,high,medium
+E-1UP8N,104,35,postgrad,low,medium
+E-BQ90S,18,52,none,medium,medium
+E-8AQPS,14,21,none,medium,high
+E-J0N06,125,68,degree,low,low
+E-9L195,49,17,left school early,high,medium
+E-WF4I6,77,43,postgrad,medium,low
+E-9KE7J,126,33,degree,medium,medium
+E-16UFZ,138,59,postgrad,medium,medium
+E-V707N,105,32,degree,high,high
+E-0BPCI,31,56,none,high,medium
+E-QY54C,74,17,GCSEs,medium,low
+E-JNAT0,13,40,none,medium,low
+E-3HR2P,103,35,A-levels,high,high
+E-ZV1GA,130,68,postgrad,medium,medium
+E-8WQ4M,122,22,degree,low,medium
+E-6OHMI,79,59,A-levels,medium,medium
+E-G4IQ9,108,54,postgrad,medium,low
+E-Z87C7,86,22,GCSEs,high,low
+E-Q4G2V,45,24,GCSEs,medium,high
+E-6H76M,137,16,GCSEs,medium,low
+E-EMU52,22,17,left school early,low,medium
+E-R969J,106,56,left school early,medium,high
+E-HJWTV,109,29,degree,medium,low
+E-01XWM,80,31,degree,medium,medium
+E-O1SZJ,74,52,degree,medium,high
+E-UEFY9,125,36,postgrad,medium,high
+E-HY7T0,57,16,GCSEs,high,low
+E-BAPOW,120,53,degree,high,high
+E-LELL6,28,25,left school early,medium,low
+E-DKQL7,81,60,GCSEs,medium,medium
+E-RJKRH,92,68,GCSEs,low,low
+E-0LMI8,7,44,left school early,medium,medium
+E-DG0LK,26,22,GCSEs,low,medium
+E-VG0CH,7,48,none,medium,medium
+E-13OZL,68,51,A-levels,low,medium
+E-CMSWD,117,24,degree,medium,low
+E-6685T,9,55,none,medium,high
+E-S377V,7,31,GCSEs,medium,high
+E-49AHW,124,37,A-levels,high,medium
+E-U9UX0,30,18,none,medium,low
+E-VK82W,83,38,GCSEs,medium,medium
+E-DL52A,4,20,none,medium,medium
+E-6KY9Y,122,60,postgrad,medium,low
+E-CILCM,27,60,GCSEs,medium,high
+E-UHPTH,140,58,postgrad,low,low
+E-XGJ1Q,78,24,degree,high,high
+E-8BNVW,18,24,none,medium,low
+E-XIFSU,29,32,GCSEs,low,high
+E-NV5MO,37,51,left school early,high,medium
+E-NUMMS,15,27,none,medium,medium
+E-4EFFF,89,58,degree,high,medium
+E-MH4PN,136,43,postgrad,medium,low
+E-BLRTV,76,59,degree,medium,low
+E-Y9QX2,132,53,postgrad,medium,low
+E-JUDT5,40,60,none,high,low
+E-0097I,16,66,GCSEs,medium,low
+E-9R9ND,85,24,postgrad,medium,medium
+E-3GIHA,78,65,A-levels,high,medium
+E-VHC3D,83,51,degree,medium,medium
+E-RFP9S,18,54,none,high,medium
+E-FBQNJ,109,37,postgrad,high,medium
+E-81EJB,116,36,postgrad,low,low
+E-M760J,124,28,postgrad,low,high
+E-R2152,75,22,degree,medium,low
+E-0F5PX,24,24,none,medium,low
+E-1L361,61,68,GCSEs,low,medium
+E-H8AEC,8,59,none,medium,low
+E-TIGY6,33,69,none,medium,medium
+E-VTJXU,62,63,left school early,medium,low
+E-9DAK6,52,39,A-levels,low,low
+E-G5MMQ,84,61,A-levels,low,high
+E-3VCFE,63,50,left school early,medium,medium
+E-S5PUY,30,69,left school early,high,high
+E-OJVZI,49,63,GCSEs,medium,medium
+E-3Z0GU,25,37,GCSEs,high,medium
+E-EF6Y3,15,50,none,low,high
+E-JEK1R,78,24,degree,low,low
+E-N7GGO,10,23,none,medium,medium
+E-625CS,83,26,postgrad,low,medium
+E-A9XM0,43,19,left school early,medium,medium
+E-JU6OJ,69,23,A-levels,medium,high
+E-UPTJ7,125,18,A-levels,medium,high
+E-LVFOW,138,24,postgrad,high,high
+E-Q8H3X,27,63,none,high,medium
+E-IAJJ2,41,25,left school early,low,medium
+E-21YAN,114,36,degree,medium,medium
+E-TGVS3,87,36,GCSEs,medium,medium
+E-4YTUK,65,41,degree,low,medium
+E-NREG8,110,24,A-levels,medium,high
+E-CP227,103,31,degree,medium,high
+E-IB4DG,136,31,degree,high,low
+E-USRZR,9,22,none,low,low
+E-8FLM6,124,44,postgrad,high,medium
+E-9STG4,100,39,GCSEs,high,medium
+E-CIV47,16,25,left school early,medium,medium
+E-D3I60,24,65,none,medium,medium
+E-EBJ51,124,39,postgrad,medium,high
+E-UJBU0,130,47,postgrad,medium,medium
+E-ROEMI,76,23,GCSEs,high,medium
+E-Y3X80,24,69,none,low,high
+E-7AK2W,50,67,GCSEs,medium,medium
+E-NYGUX,77,21,degree,medium,medium
+E-8MIT7,71,16,GCSEs,medium,medium
+E-OLYTS,107,44,A-levels,medium,medium
+E-J0G50,56,21,degree,high,low
+E-CKVJK,98,37,degree,medium,low
+E-3A6YL,121,48,postgrad,medium,medium
+E-M7SMC,73,28,A-levels,low,medium
+E-KLBIP,74,61,GCSEs,high,medium
+E-5SILU,111,47,degree,medium,low
+E-Y6GU5,107,68,postgrad,medium,low
+E-ZBSFN,31,54,GCSEs,high,medium
+E-IVF4D,113,26,degree,medium,high
+E-QP5M3,3,65,none,high,high
+E-50502,79,58,left school early,medium,medium
+E-5OEQX,95,17,GCSEs,low,medium
+E-EIR9U,87,50,degree,medium,high
+E-BZQAN,43,50,none,low,medium
+E-0X3FG,80,51,left school early,low,low
+E-28INI,18,19,none,medium,medium
+E-KOE6R,70,33,GCSEs,low,low
+E-U5DFN,140,61,postgrad,high,high
+E-9O9YP,130,61,postgrad,medium,low
+E-EL532,119,58,postgrad,low,low
+E-NWN06,88,41,degree,medium,low
+E-AV3JC,118,70,postgrad,low,high
+E-LJDWC,26,39,none,medium,low
+E-DOYWL,61,35,GCSEs,medium,low
+E-G6HSH,98,45,GCSEs,low,low
+E-Y20K0,2,39,left school early,medium,medium
+E-CMCUT,112,25,GCSEs,medium,medium
+E-LYFSP,130,67,postgrad,medium,medium
+E-9QIKQ,93,64,left school early,medium,low
+E-N057X,36,46,none,medium,low
+E-EJRBV,61,68,degree,medium,low
+E-B7ITA,139,26,postgrad,medium,low
+E-B5SQ0,2,18,none,medium,high
+E-6GI0D,46,65,left school early,high,low
+E-OABT3,43,19,left school early,medium,medium
+E-XIRHB,112,23,degree,medium,high
+E-DFO8C,26,43,left school early,low,high
+E-UP0UR,1,21,none,medium,low
+E-0RN6H,21,28,left school early,medium,high
+E-3D93T,61,48,GCSEs,medium,medium
+E-8W9UR,111,41,postgrad,medium,high
+E-2X720,60,49,left school early,high,high
+E-AQNCD,8,23,left school early,low,low
+E-X23SY,103,60,degree,high,medium
+E-02FAP,129,35,postgrad,medium,high
+E-C4XU5,107,49,degree,medium,low
+E-7T3BD,72,37,A-levels,high,medium
+E-AIAK5,89,19,GCSEs,medium,medium
+E-LISH3,120,25,degree,medium,low
+E-P4WYJ,64,23,A-levels,medium,high
+E-YDF1Z,106,56,GCSEs,low,high
+E-QGM5V,133,64,postgrad,low,high
+E-ZYCMV,91,61,A-levels,high,medium
+E-G7RI0,67,57,GCSEs,high,high
+E-6O9YZ,62,17,GCSEs,low,high
+E-5PN43,33,32,GCSEs,high,medium
+E-W77QK,81,36,GCSEs,medium,high
+E-4CI4J,125,30,postgrad,medium,low
+E-FW80O,41,54,none,medium,high
+E-U0COJ,48,70,left school early,high,medium
+E-QGEVK,46,18,left school early,medium,medium
+E-F1F1L,46,53,none,medium,medium
+E-VYV2V,27,63,none,low,low
+E-Y1LWN,114,25,degree,medium,medium
+E-MHLD9,71,60,degree,medium,high
+E-8NL4I,78,68,A-levels,medium,medium
+E-O0TRD,40,52,none,low,medium
+E-S80QM,59,40,GCSEs,medium,low
+E-DANTN,98,29,degree,medium,low
+E-7CETE,103,26,postgrad,high,low
+E-4BVN8,119,52,degree,low,medium
+E-LMMDP,99,50,A-levels,medium,low
+E-NE9NN,108,19,A-levels,medium,medium
+E-PWZ6D,78,70,degree,medium,medium
+E-BJD8B,104,48,GCSEs,high,low
+E-GG7JP,53,42,A-levels,high,medium
+E-51VG7,77,40,degree,high,low
+E-TQD4K,74,25,degree,medium,low
+E-S4IHR,37,50,left school early,low,medium
+E-2XF7Y,82,55,degree,medium,medium
+E-C2QWF,91,58,postgrad,medium,high
+E-K2C0X,138,53,postgrad,high,medium
+E-JI8QL,115,28,postgrad,medium,low
+E-OD4K7,132,24,postgrad,medium,medium
+E-HN00C,102,63,degree,high,medium
+E-UPVRD,40,70,GCSEs,medium,low
+E-8CX8F,53,68,none,high,low
+E-8WU3R,112,58,A-levels,high,medium
+E-Y8O69,94,22,A-levels,high,medium
+E-55X7R,129,57,degree,medium,medium
+E-9U47Y,139,21,degree,medium,high
+E-HO0VH,65,22,GCSEs,high,medium
+E-R0FM2,21,69,none,low,low
+E-QWB0H,41,55,none,medium,medium
+E-W1UIP,72,41,A-levels,high,high
+E-1IQXZ,17,24,none,medium,low
+E-Z2YVL,68,30,A-levels,medium,medium
+E-DA2RN,8,33,left school early,medium,medium
+E-Y38WT,15,27,left school early,medium,low
+E-553KW,104,56,A-levels,medium,medium
+E-RLM5M,78,62,GCSEs,high,low
+E-Y7S36,27,23,GCSEs,medium,high
+E-MX9SE,6,49,left school early,medium,low
+E-Y8VYI,118,25,postgrad,medium,medium
+E-KSWI6,37,25,none,high,medium
+E-R1UFH,41,33,A-levels,high,medium
+E-QJDSN,95,28,degree,medium,medium
+E-FZC67,67,26,A-levels,medium,low
+E-VFJDR,113,65,postgrad,medium,high
+E-1IV5W,101,56,A-levels,medium,low
+E-TZEGY,74,22,A-levels,medium,low
+E-HBPX5,17,37,left school early,medium,high
+E-FGIHY,85,16,GCSEs,medium,medium
+E-D7TU9,10,25,none,high,low
+E-ROM3Z,14,64,none,medium,medium
+E-7CQKD,128,46,degree,medium,medium
+E-X8C28,64,36,GCSEs,high,medium
+E-P3WJR,1,17,none,medium,low
+E-ILAZC,50,26,none,low,low
+E-P4E8T,71,20,A-levels,medium,high
+E-E2L2F,5,34,left school early,high,medium
+E-JSCSF,25,63,A-levels,medium,low
+E-11V8P,66,25,postgrad,low,medium
+E-L57Y9,1,65,none,low,medium
+E-6HHR8,54,53,GCSEs,high,low
+E-7TUJG,43,56,none,medium,low
+E-GPPR8,24,48,none,medium,low
+E-A51LI,117,39,degree,high,low
+E-7WI57,121,46,A-levels,medium,low
+E-61II4,32,54,GCSEs,high,medium
+E-4VPAA,84,31,degree,low,medium
+E-25U3P,124,64,degree,high,medium
+E-R4VXL,79,64,A-levels,low,low
+E-FKR26,131,45,postgrad,high,medium
+E-6R08X,76,23,postgrad,medium,low
+E-48A54,19,28,none,medium,high
+E-ICW8V,88,20,A-levels,low,high
+E-Z9UR7,62,23,A-levels,medium,low
+E-Q2Y4P,17,58,none,medium,medium
+E-7TCOZ,26,24,none,medium,high
+E-W6ET3,57,29,degree,medium,medium
+E-DA9WH,109,54,postgrad,high,medium
+E-RGIFL,18,67,none,low,high
+E-EWPGV,69,34,left school early,medium,medium
+E-7ZWW5,91,36,degree,medium,medium
+E-5TQ9D,41,19,A-levels,high,low
+E-EU4L5,93,31,postgrad,low,low
+E-4HW43,128,30,postgrad,low,medium
+E-SK359,92,37,postgrad,medium,medium
+E-L8Z7I,16,59,none,medium,low
+E-8SY2M,19,66,none,high,medium
+E-299PG,1,20,none,low,medium
+E-TV82D,63,23,A-levels,medium,low
+E-LXJ6Y,10,27,none,low,low
+E-PDZUI,123,35,postgrad,high,high
+E-F6WDG,26,68,none,high,low
+E-OMXJF,24,61,GCSEs,medium,high
+E-LRR2J,114,66,A-levels,medium,medium
+E-PPQNO,22,52,none,low,medium
+E-IMY96,11,27,left school early,high,medium
+E-YZHWW,20,49,none,medium,high
+E-JLD0T,99,23,degree,medium,low
+E-DMRKS,110,33,postgrad,low,low
+E-KXTUF,12,19,GCSEs,low,medium
+E-I6SOU,109,20,A-levels,low,medium
+E-1UQXJ,92,27,degree,medium,high
+E-C0AR0,115,58,postgrad,high,low
+E-Y629R,59,28,GCSEs,low,high
+E-OVJAR,57,19,GCSEs,low,low
+E-HW940,11,40,none,low,medium
+E-M7QWR,81,69,GCSEs,medium,low
+E-BDVPI,140,65,postgrad,high,low
+E-DSBS5,59,26,A-levels,low,high
+E-JQMLJ,42,48,left school early,medium,high
+E-4GS0F,24,36,none,high,medium
+E-WBI45,58,30,GCSEs,medium,medium
+E-YYOQF,74,66,degree,medium,low
+E-0GBFW,95,63,GCSEs,medium,high
+E-E3T0H,109,49,postgrad,low,medium
+E-UPZ5J,7,57,none,low,low
+E-G9E6S,123,43,postgrad,low,high
+E-9FUYA,73,68,degree,low,low
+E-KI6CJ,50,37,none,low,high
+E-6SDYY,88,70,A-levels,high,low
+E-E98HL,88,48,degree,high,medium
+E-YE19E,4,62,none,medium,high
+E-9DY70,122,37,postgrad,medium,medium
+E-MBYWI,114,41,A-levels,medium,low
+E-F8IWH,103,52,degree,medium,medium
+E-8L317,140,52,postgrad,high,medium
+E-BUK3X,54,60,left school early,low,low
+E-5KFBO,94,16,GCSEs,medium,low
+E-4AVMI,7,63,none,medium,high
+E-Q81XR,4,31,none,medium,medium
+E-ZP9US,41,48,none,medium,high
+E-EM9N4,123,67,degree,medium,low
+E-YH9Q4,47,66,GCSEs,medium,low
+E-6XPYF,13,45,none,medium,medium
+E-EM2IF,111,42,degree,medium,medium
+E-HF5A8,31,26,left school early,low,medium
+E-U1HGC,65,68,GCSEs,high,high
+E-KU72H,139,40,postgrad,medium,medium
+E-3TKZ6,72,62,none,medium,high
+E-JRFTF,46,69,none,low,high
+E-UWBTK,4,45,left school early,high,medium
+E-CFV3C,12,62,none,high,low
+E-GCK5I,42,24,A-levels,high,low
+E-J1YE2,54,61,GCSEs,medium,high
+E-P5BX9,62,41,GCSEs,medium,medium
+E-35UAF,106,39,A-levels,high,medium
+E-TQLBZ,104,17,GCSEs,medium,medium
+E-IQ4OF,76,58,postgrad,medium,low
+E-AYNU0,46,56,left school early,high,high
+E-8B6PJ,120,37,postgrad,medium,high
+E-8L9B3,40,21,GCSEs,medium,low
+E-OT0VX,140,49,postgrad,medium,low
+E-J32F6,62,31,degree,medium,medium
+E-GYU6Y,51,28,left school early,medium,low
+E-OW9Y1,55,56,left school early,high,medium
+E-6Z84Q,41,34,left school early,medium,medium
+E-T5X3C,127,67,postgrad,medium,medium
+E-5BGZ0,30,39,left school early,medium,high
+E-2DPCZ,117,38,postgrad,medium,low
+E-MAHB3,87,34,postgrad,high,medium
+E-7TV5Z,63,48,GCSEs,medium,low
+E-SMRD3,75,23,A-levels,medium,medium
+E-KUSSR,42,51,GCSEs,medium,low
+E-X5M8P,18,51,none,medium,low
+E-YHYQ8,112,41,postgrad,medium,medium
+E-QM2OX,108,41,postgrad,high,low
+E-C3DXM,40,24,left school early,medium,high
+E-Y57QD,85,50,A-levels,low,high
+E-IYIJE,7,55,left school early,high,medium
+E-PR9TO,63,53,GCSEs,medium,low
+E-39BCP,121,64,degree,low,high
+E-6ZI7B,60,48,A-levels,medium,low
+E-YYIGB,56,19,A-levels,low,medium
+E-V77G1,8,16,none,low,low
+E-KBWWW,117,47,degree,low,high
+E-O84W6,77,23,A-levels,high,medium
+E-EXH6D,134,28,postgrad,high,high
+E-I1JKU,107,41,degree,medium,low
+E-HDPJS,58,35,none,medium,medium
+E-CZVPD,70,52,GCSEs,medium,low
+E-JVEPW,127,60,postgrad,medium,medium
+E-V33B4,103,32,degree,medium,medium
+E-2RFXV,121,20,A-levels,medium,medium
+E-SB61L,67,54,GCSEs,medium,low
+E-OMNEL,138,47,degree,medium,medium
+E-Y43CC,136,69,postgrad,low,medium
+E-UOBRD,132,69,postgrad,high,low
+E-VSMLZ,49,59,GCSEs,medium,low
+E-0U9DA,4,35,none,medium,medium
+E-39ESE,3,47,none,low,medium
+E-JMVOY,18,31,none,low,medium
+E-MH3FN,51,65,left school early,medium,high
+E-FYS3J,116,63,postgrad,medium,medium
+E-RY40K,139,52,degree,high,medium
+E-0QJTA,69,70,left school early,medium,low
+E-0JJGG,113,23,postgrad,medium,low
+E-OINB6,22,66,none,low,high
+E-XC71O,26,34,none,medium,medium
+E-MPWJG,64,63,left school early,medium,medium
+E-TL5CF,51,30,left school early,high,medium
+E-IOGRP,54,54,none,medium,medium
+E-M8R9R,111,48,degree,medium,low
+E-UHG7E,83,66,degree,medium,medium
+E-QL9QP,110,33,postgrad,medium,medium
+E-36JWB,14,39,none,low,medium
+E-0PKUU,113,60,postgrad,medium,low
+E-UWE98,29,67,none,medium,high
+E-WIPGS,49,36,left school early,medium,low
+E-ZGKDN,62,60,GCSEs,medium,high
+E-MQYAH,11,17,none,medium,high
+E-K088Z,134,42,postgrad,medium,high
+E-444NK,60,32,none,high,medium
+E-YPQNV,81,35,degree,high,medium
+E-IO72A,90,32,postgrad,medium,high
+E-03JUL,112,33,postgrad,medium,medium
+E-0PRZV,20,29,none,medium,high
+E-T59GL,122,44,postgrad,high,low
+E-1P7RS,113,16,GCSEs,medium,medium
+E-0T4EX,136,35,postgrad,low,medium
+E-3DTLH,112,55,postgrad,high,low
+E-XFPK5,11,25,none,medium,high
+E-IRTR5,140,64,postgrad,medium,high
+E-91YMJ,55,64,left school early,medium,medium
+E-4MSUS,14,27,left school early,high,high
+E-NN87Q,31,51,GCSEs,low,high
+E-ZTO1F,52,18,GCSEs,medium,medium
+E-2ZTS3,83,31,degree,medium,medium
+E-042LY,90,47,degree,medium,low
+E-687CV,36,33,GCSEs,high,low
+E-4YWG1,50,29,left school early,medium,high
+E-S85ML,47,40,GCSEs,high,high
+E-NHP1U,59,44,GCSEs,low,low
+E-YKE9F,133,52,degree,medium,high
+E-CYZ7S,27,40,none,medium,medium
+E-NVTAN,129,68,postgrad,medium,high
+E-LE5H3,3,54,none,high,medium
+E-5YHP5,131,68,postgrad,low,high
+E-2O8ND,74,35,A-levels,medium,high
+E-W7SFQ,33,44,left school early,medium,medium
+E-3LTFI,39,64,A-levels,high,medium
+E-ZETKP,3,43,none,medium,high
+E-5VDCG,28,59,left school early,low,medium
+E-UKZTV,18,29,left school early,low,high
+E-NY03V,18,57,none,low,low
+E-UKHFH,12,28,none,high,medium
+E-DV8A4,3,46,none,medium,medium
+E-STKLX,93,44,A-levels,medium,low
+E-S5MHI,126,57,postgrad,medium,medium
+E-VOVKE,44,55,A-levels,high,medium
+E-RIIPJ,106,70,degree,medium,medium
+E-8LYYX,109,56,postgrad,medium,high
+E-9XHRO,97,37,postgrad,low,low
+E-9BY4C,30,39,none,medium,low
+E-WM8LS,1,16,none,high,high
+E-WDDS5,64,48,left school early,medium,low
+E-QSTPG,32,58,none,high,medium
+E-QC529,72,41,left school early,high,medium
+E-MSQET,85,40,left school early,medium,medium
+E-2ZACS,1,55,none,medium,medium
+E-4DI7N,55,60,GCSEs,low,low
+E-AKRHZ,6,63,none,low,medium
+E-T2SLH,39,38,left school early,high,low
+E-6I2KL,63,19,GCSEs,high,medium
+E-8TW48,58,57,none,medium,medium
+E-AEYRX,131,69,postgrad,medium,medium
+E-51N0X,16,64,left school early,high,low
+E-7MW0S,55,28,GCSEs,medium,medium
+E-R8U2H,76,17,GCSEs,medium,high
+E-RZWZZ,113,57,A-levels,high,low
+E-3A70H,71,48,A-levels,high,medium
+E-J1FO2,127,17,GCSEs,low,medium
+E-F1GP1,69,33,left school early,high,medium
+E-XLQP5,65,24,GCSEs,medium,medium
+E-J2CIE,40,60,A-levels,low,low
+E-4S1UQ,20,61,none,low,medium
+E-EJAN6,21,43,none,medium,low
+E-SQJVF,81,38,degree,high,low
+E-X76RK,71,49,GCSEs,high,medium
+E-CON4R,118,22,A-levels,low,high
+E-RZXHM,28,57,none,medium,low
+E-IL68U,31,44,none,high,medium
+E-5F3DX,127,54,postgrad,medium,medium
+E-AQL06,65,60,left school early,low,medium
+E-6Z6CC,19,22,none,medium,medium
+E-Z0SHZ,91,53,degree,high,high
+E-DLQ9E,119,40,postgrad,low,low
+E-94DFR,131,35,degree,low,medium
+E-5ITPQ,73,25,degree,high,low
+E-ETCHB,1,67,none,medium,medium
+E-JSPKE,38,54,GCSEs,low,medium
+E-58L9K,38,44,left school early,medium,medium
+E-L4UWN,39,50,none,medium,medium
+E-5I78U,21,39,none,medium,medium
+E-9XFZA,36,53,GCSEs,medium,high
+E-8F6KJ,122,67,postgrad,medium,medium
+E-8PT4M,110,65,A-levels,medium,high
+E-JWTZI,55,24,A-levels,medium,low
+E-P05DJ,77,45,left school early,high,high
+E-XY2YY,55,47,left school early,medium,high
+E-OL7E6,46,63,A-levels,high,medium
+E-4LX99,33,31,A-levels,medium,medium
+E-69GUP,80,51,A-levels,high,low
+E-5UL9W,117,32,postgrad,medium,medium
+E-0JL6Q,48,30,left school early,low,high
+E-NJLKX,79,35,GCSEs,high,medium
+E-DW8R8,61,36,GCSEs,high,medium
+E-8YMM7,117,50,postgrad,medium,low
+E-7KXXS,69,40,A-levels,medium,low
+E-TTR5G,82,66,A-levels,high,medium
+E-46JD2,9,53,none,medium,low
+E-366FZ,57,49,left school early,high,medium
+E-HBIAW,72,47,degree,medium,medium
+E-D6KET,39,59,none,medium,medium
+E-F3G3T,45,68,left school early,low,medium
+E-A7IWS,37,23,left school early,low,medium
+E-PAQYP,36,60,none,high,high
+E-8R92I,30,62,none,medium,low
+E-RX36Z,55,43,GCSEs,high,high
+E-M7AEF,88,18,A-levels,high,low
+E-K88AE,23,40,none,medium,low
+E-OU9W2,133,48,postgrad,high,medium
+E-3XD45,108,26,degree,high,low
+E-WFA6Z,89,36,degree,high,low
+E-55LOS,68,54,degree,medium,high
+E-8OYY4,9,17,none,medium,low
+E-8SUGF,130,52,degree,low,high
+E-1KDGV,13,48,none,medium,low
+E-YXQBW,138,61,postgrad,medium,high
+E-971HS,17,19,none,low,medium
+E-GGE49,117,45,postgrad,low,medium
+E-I9LI1,125,48,postgrad,high,high
+E-I7F16,102,37,degree,low,high
+E-LUBNJ,19,60,left school early,high,medium
+E-CC4XH,76,43,GCSEs,medium,medium
+E-AIKVW,21,43,none,medium,low
+E-1ZF88,67,31,A-levels,medium,medium
+E-MDRYC,13,53,none,medium,low
+E-7OODG,109,26,postgrad,high,low
+E-148C6,98,52,degree,low,low
+E-EC1WE,105,23,A-levels,medium,medium
+E-00JTY,56,29,GCSEs,medium,medium
+E-TSN5U,122,58,postgrad,low,low
+E-QFXKD,57,31,left school early,low,low
+E-5YW8Y,28,66,GCSEs,medium,high
+E-EI7XZ,139,38,postgrad,low,medium
+E-E42X6,109,17,GCSEs,high,low
+E-A96GN,96,31,postgrad,medium,medium
+E-LHXCM,26,62,left school early,high,medium
+E-4Z1G5,40,48,left school early,medium,medium
+E-HL8IZ,99,46,A-levels,medium,medium
+E-JJ50Y,25,69,left school early,low,medium
+E-AVHT2,30,21,none,medium,low
+E-A7D91,97,47,postgrad,medium,medium
+E-8R0ME,32,25,left school early,medium,medium
+E-8YM75,105,40,postgrad,medium,medium
+E-K3QLA,50,43,GCSEs,high,medium
+E-LXUM3,3,33,none,medium,high
+E-QUA7O,11,63,none,high,low
+E-DA0IO,11,31,none,medium,high
+E-C4XYJ,12,57,none,medium,high
+E-VRHX1,1,28,none,low,high
+E-ZGA6X,108,27,postgrad,high,low
+E-ZX6KB,51,27,left school early,high,high
+E-97PPE,62,24,GCSEs,low,medium
+E-MHC0B,100,39,A-levels,low,high
+E-OIZ8S,125,45,postgrad,medium,high
+E-90XDR,74,18,A-levels,low,low
+E-DE4M6,125,32,GCSEs,medium,high
+E-0GQMM,80,21,none,high,high
+E-YTGN7,32,54,none,high,medium
+E-3J6IU,59,37,GCSEs,high,low
+E-KQGHO,49,61,none,medium,low
+E-PXXYC,96,36,A-levels,medium,medium
+E-P8BYW,44,34,none,medium,medium
+E-W1HS5,60,63,left school early,high,medium
+E-LC90O,112,67,postgrad,medium,medium
+E-IGPPD,91,29,A-levels,medium,high
+E-U9G2L,120,55,postgrad,high,medium
+E-H02CE,18,65,none,high,medium
+E-6T9U9,27,64,left school early,medium,medium
+E-A5NV0,139,67,postgrad,medium,medium
+E-V9XJM,2,70,none,medium,medium
+E-V432W,62,51,degree,medium,medium
+E-L9KV9,34,58,left school early,medium,high
+E-DJIMV,70,36,GCSEs,medium,high
+E-8CW2G,18,32,none,medium,low
+E-DK204,55,52,left school early,high,low
+E-G26OC,88,56,degree,medium,low
+E-G23CP,140,38,degree,medium,medium
+E-3M3FQ,106,56,degree,low,low
+E-NMNSW,78,45,degree,medium,medium
+E-3EJOZ,58,70,GCSEs,high,low
+E-TJ3D9,139,28,postgrad,medium,high
+E-CNUJF,45,30,GCSEs,high,high
+E-OCN7X,122,30,postgrad,high,low
+E-AB7R8,81,62,GCSEs,high,low
+E-ZFXZ3,62,23,left school early,low,medium
+E-ZB4K8,47,45,left school early,low,medium
+E-QTMJ7,98,28,GCSEs,low,medium
+E-S0LI0,124,65,postgrad,medium,medium
+E-IY0X8,138,69,postgrad,medium,high
+E-QYXGO,140,59,postgrad,medium,low
+E-LO7CZ,138,47,postgrad,medium,low
+E-WN2T3,108,39,degree,medium,low
+E-S4MGB,119,56,postgrad,high,medium
+E-3WE8Z,64,52,GCSEs,medium,low
+E-J4WCO,79,31,left school early,low,low
+E-CQ23Q,110,17,GCSEs,high,high
+E-A9K04,120,46,degree,medium,high
+E-LGSRI,70,70,GCSEs,high,medium
+E-DZ26F,34,47,A-levels,low,medium
+E-FI6ER,91,59,postgrad,medium,low
+E-L7CVF,36,19,left school early,medium,medium
+E-G5MGC,42,47,left school early,low,high
+E-DBZ7F,19,31,left school early,medium,low
+E-244KO,138,48,postgrad,medium,high
+E-S0YF9,41,32,none,medium,high
+E-364V0,13,60,left school early,medium,medium
+E-S2II0,63,39,postgrad,medium,low
+E-34OOJ,21,25,none,medium,medium
+E-TUIK1,19,59,none,medium,medium
+E-VJICS,40,43,left school early,medium,medium
+E-FH5JF,87,48,degree,high,high
+E-2L49W,107,61,A-levels,high,medium
+E-Z1UBY,87,26,left school early,medium,medium
+E-3U0H8,50,34,left school early,medium,low
+E-94JBY,40,59,none,medium,medium
+E-QYB9R,99,70,postgrad,medium,low
+E-PTHDP,99,55,postgrad,medium,medium
+E-4XLY5,126,34,postgrad,low,medium
+E-XOBUG,29,60,none,medium,low
+E-78ZC9,97,37,degree,medium,medium
+E-JYUXG,34,32,none,high,low
+E-OU0W7,19,40,none,medium,medium
+E-FAT2X,90,26,postgrad,high,medium
+E-ZET1P,10,63,none,high,low
+E-LPUWB,80,37,postgrad,high,medium
+E-6HF4I,135,37,postgrad,high,low
+E-Z63PN,31,32,none,medium,low
+E-8MMS2,126,57,degree,medium,high
+E-HIDKG,14,42,none,high,high
+E-0TB4Q,19,45,none,high,low
+E-T7CU8,53,40,GCSEs,high,high
+E-73UAA,114,42,GCSEs,low,medium
+E-38V30,139,23,postgrad,medium,low
+E-KV0ZE,121,54,A-levels,high,medium
+E-ZN099,137,45,postgrad,medium,low
+E-SCRO8,11,65,none,medium,low
+E-NDG7F,40,70,degree,high,medium
+E-CPS50,55,38,degree,medium,low
+E-KC95N,117,46,postgrad,medium,medium
+E-Q884J,24,27,none,medium,low
+E-N1N5R,69,43,A-levels,medium,medium
+E-GJGK2,33,42,left school early,high,medium
+E-GTCYF,128,23,postgrad,medium,low
+E-ECSBU,57,68,GCSEs,medium,low
+E-9M5ZM,8,53,none,medium,low
+E-K2W2C,77,70,GCSEs,low,medium
+E-M8F3I,44,61,GCSEs,high,high
+E-GPWKC,68,47,GCSEs,medium,low
+E-N2SE0,70,41,GCSEs,medium,medium
+E-8WDZR,7,45,none,medium,high
+E-W2J2C,105,33,postgrad,high,medium
+E-BTN76,72,60,left school early,medium,medium
+E-QFNKZ,73,59,GCSEs,high,high
+E-PJ1TV,35,45,none,high,high
+E-W2Q4N,25,48,none,high,medium
+E-QXPDH,47,28,none,low,high
+E-R0Y2E,46,67,none,medium,medium
+E-96M8J,13,47,none,medium,high
+E-Z6S60,30,60,none,low,medium
+E-OF2TX,39,57,A-levels,medium,medium
+E-XCZD9,87,39,left school early,medium,low
+E-3SQ3D,72,54,GCSEs,medium,medium
+E-XFQEB,54,56,degree,high,high
+E-QIRRQ,57,52,left school early,medium,medium
+E-N5F62,4,64,none,low,high
+E-1GXI9,68,38,degree,medium,high
+E-Y7DMS,117,16,GCSEs,medium,high
+E-XPAKF,123,42,postgrad,medium,medium
+E-QEEB6,115,23,degree,low,high
+E-QTFZN,133,25,postgrad,medium,high
+E-1KAUP,105,18,A-levels,low,low
+E-W1RDE,130,45,postgrad,low,medium
+E-AQNPE,63,70,A-levels,medium,low
+E-Q4SVH,63,70,GCSEs,medium,high
+E-F5VLU,125,18,A-levels,high,low
+E-IQXPO,49,48,none,medium,medium
+E-6IZED,105,56,postgrad,medium,medium
+E-ET83Z,119,23,left school early,medium,high
+E-L34LI,29,21,A-levels,medium,high
+E-EQOXF,126,25,degree,medium,low
+E-OONR0,139,16,GCSEs,medium,medium
+E-M9RIT,33,42,none,high,low
+E-V4B1K,119,69,postgrad,medium,high
+E-CQN0B,68,29,left school early,medium,medium
+E-RCXN2,60,58,GCSEs,high,low
+E-1ZCYU,89,62,postgrad,medium,low
+E-KV3EO,50,23,left school early,high,medium
+E-HQ57U,29,55,none,high,high
+E-6DH7J,18,39,none,medium,medium
+E-OQ0Y2,98,43,A-levels,high,medium
+E-46LLI,102,56,postgrad,low,low
+E-GL4C8,71,54,A-levels,high,medium
+E-Y0VDV,17,43,none,low,high
+E-R5L6R,58,43,GCSEs,medium,low
+E-P2KNW,11,46,none,high,low
+E-KL9Z6,65,36,degree,medium,high
+E-ICCT5,9,30,none,low,medium
+E-XD5KX,99,30,GCSEs,high,high
+E-HGOAV,43,55,none,medium,low
+E-9S9WW,48,64,left school early,medium,low
+E-3BHK2,98,56,postgrad,medium,low
+E-WJM58,58,56,left school early,medium,high
+E-VH6Q8,30,56,none,medium,low
+E-VW9NA,21,50,GCSEs,low,high
+E-67OKC,121,62,postgrad,medium,medium
+E-BDH02,119,40,degree,medium,high
+E-JH2LK,64,65,A-levels,medium,low
+E-GS8W0,20,17,left school early,medium,low
+E-J4AL0,68,39,GCSEs,medium,low
+E-BXPUE,90,52,left school early,low,medium
+E-L0LCZ,16,23,left school early,medium,medium
+E-4S8AG,58,32,GCSEs,medium,high
+E-1ITUM,35,53,GCSEs,low,medium
+E-PY2PC,111,64,degree,medium,low
+E-YI0M7,122,40,postgrad,low,high
+E-670KM,93,31,postgrad,medium,medium
+E-GQJFY,60,58,GCSEs,high,low
+E-UL38V,34,23,A-levels,high,low
+E-8D7CE,64,31,A-levels,low,low
+E-2TN7T,112,68,postgrad,low,medium
+E-NPF72,114,23,postgrad,medium,medium
+E-YAC8M,104,31,degree,low,medium
+E-DOIMZ,74,57,A-levels,low,medium
+E-WQGAD,38,52,none,low,medium
+E-IMAQA,127,16,GCSEs,low,medium
+E-4ULZU,68,27,left school early,medium,medium
+E-FT9YV,128,45,postgrad,medium,low
+E-RFCO7,130,22,degree,high,low
+E-CER8C,81,44,left school early,low,medium
+E-42TRD,70,27,degree,low,medium
+E-00EIU,21,70,none,medium,medium
+E-HOAYD,14,67,none,medium,high
+E-4BXVH,85,70,GCSEs,high,low
+E-O1RXI,126,24,degree,medium,low
+E-G4UNX,21,63,left school early,medium,high
+E-FZYY9,102,32,degree,medium,high
+E-K1Z5B,120,68,A-levels,medium,medium
+E-FJ41F,33,43,GCSEs,high,medium
+E-PUBLQ,2,22,none,high,medium
+E-DQHDK,80,67,degree,medium,medium
+E-IQSUH,72,25,left school early,high,low
+E-TA1SO,16,40,none,medium,low
+E-GBSYO,70,31,left school early,high,medium
+E-485W6,22,35,none,low,low
+E-AVH1I,79,17,GCSEs,low,low
+E-Z7FZT,19,18,none,medium,medium
+E-6NJ8U,68,43,A-levels,high,high
+E-9WEU7,112,24,postgrad,medium,low
+E-1GH9N,24,38,none,low,high
+E-T69N3,120,25,postgrad,high,low
+E-L1ZBM,42,37,left school early,high,low
+E-X0948,20,41,GCSEs,low,medium
+E-BZNC9,5,59,none,medium,medium
+E-TKKUO,137,16,GCSEs,medium,medium
+E-ORDJG,115,53,postgrad,medium,high
+E-UWZIX,52,35,left school early,high,medium
+E-6EGQO,98,35,A-levels,low,medium
+E-0W1DS,118,53,degree,medium,medium
+E-G7TBT,84,27,GCSEs,medium,high
+E-1OEVZ,19,63,left school early,medium,high
+E-E3CSM,76,22,degree,low,low
+E-NMIC1,71,55,A-levels,high,low
+E-WSSKC,128,57,postgrad,medium,low
+E-0PP9K,66,34,GCSEs,medium,medium
+E-OI4J3,64,41,GCSEs,medium,medium
+E-4RXBV,86,25,degree,medium,high
+E-FWONV,70,64,GCSEs,medium,low
+E-1KINN,40,67,none,low,medium
+E-VGKP7,86,18,A-levels,medium,high
+E-3Z4T4,113,33,postgrad,medium,high
+E-0IY1L,95,61,A-levels,high,medium
+E-8WAVA,81,25,left school early,high,high
+E-5LSCA,104,47,degree,medium,low
+E-47WOK,86,19,left school early,high,low
+E-C97HQ,7,66,none,high,medium
+E-E3STU,51,19,A-levels,medium,medium
+E-0LF7X,65,64,GCSEs,medium,low
+E-FKVOU,75,46,A-levels,high,high
+E-MB2U0,72,49,A-levels,medium,low
+E-37F7F,102,25,degree,medium,low
+E-E7866,3,59,none,medium,low
+E-NKSF4,136,51,postgrad,low,high
+E-Q8DDG,35,19,left school early,medium,low
+E-XZOSI,76,60,A-levels,low,medium
+E-XYXL2,130,58,postgrad,high,low
+E-HTZ45,82,50,GCSEs,medium,low
+E-FZ6RX,86,24,degree,medium,low
+E-HTUCR,59,61,A-levels,high,low
+E-8A170,73,66,A-levels,high,medium
+E-DZ95J,117,18,A-levels,high,high
+E-QE536,30,46,left school early,medium,low
+E-8DE4C,125,40,postgrad,low,medium
+E-9C2MU,59,47,GCSEs,medium,medium
+E-MSTP3,111,18,A-levels,low,low
+E-4FJ7R,6,58,none,medium,low
+E-JGDSY,96,46,postgrad,medium,low
+E-L4EBE,85,28,postgrad,low,medium
+E-JCTVF,113,33,A-levels,medium,medium
+E-03EH5,98,51,degree,medium,low
+E-3NVJU,139,27,postgrad,medium,high
+E-SBP1Z,65,67,postgrad,medium,medium
+E-45KE5,6,28,none,medium,low
+E-HQEYO,126,58,postgrad,high,medium
+E-F2XF8,15,30,none,medium,medium
+E-92YWO,98,69,postgrad,high,low
+E-II7KB,51,30,left school early,high,medium
+E-WEZC1,42,40,left school early,medium,low
+E-X6APK,104,35,A-levels,medium,medium
+E-TFS2Y,84,37,degree,high,high
+E-199BR,21,67,left school early,medium,medium
+E-DVW10,114,37,degree,high,low
+E-BA890,134,51,postgrad,low,high
+E-UKFV2,103,63,postgrad,high,low
+E-EVRUR,6,30,none,medium,medium
+E-QHFKT,98,64,GCSEs,high,medium
+E-6JMV4,114,62,degree,medium,high
+E-XBXTL,118,55,postgrad,high,medium
+E-E7AXU,103,70,postgrad,low,low
+E-0T2RJ,69,39,A-levels,medium,medium
+E-9JHCA,91,31,postgrad,low,medium
+E-TK9LS,100,47,postgrad,medium,medium
+E-NJ02N,103,59,postgrad,low,medium
+E-VLUDB,12,39,left school early,medium,low
+E-4YEVN,118,23,A-levels,low,low
+E-4QTWZ,71,56,A-levels,medium,high
+E-EW6GS,127,25,A-levels,medium,low
+E-UZUU2,104,62,postgrad,medium,high
+E-JA0BO,85,37,degree,high,medium
+E-12996,63,68,left school early,high,medium
+E-FY7O0,131,35,postgrad,medium,high
+E-3558A,10,29,none,medium,medium
+E-OIT2U,139,18,A-levels,low,medium
+E-VXDO3,66,28,A-levels,medium,medium
+E-UST21,28,26,left school early,medium,low
+E-X39IF,15,54,none,medium,medium
+E-UG7RQ,89,22,A-levels,high,medium
+E-JJH7X,63,43,GCSEs,low,high
+E-ZE84L,21,58,left school early,high,low
+E-P59VQ,61,35,A-levels,high,high
+E-84P4T,116,49,postgrad,low,low
+E-KI85L,31,68,none,medium,low
+E-NM098,64,62,none,medium,high
+E-PAC4J,69,39,GCSEs,medium,high
+E-ZOID7,134,27,postgrad,medium,low
+E-YJPCH,61,68,left school early,medium,high
+E-2CDXS,84,67,degree,low,low
+E-P2S2O,68,18,GCSEs,low,medium
+E-USV9I,41,18,none,medium,high
+E-GGUXT,58,61,left school early,medium,medium
+E-236I5,80,27,GCSEs,medium,medium
+E-UBR25,138,60,postgrad,medium,medium
+E-UUJ2E,98,70,degree,high,medium
+E-7INC3,77,44,A-levels,medium,high
+E-GITAZ,77,70,GCSEs,high,medium
+E-HIGZX,57,50,left school early,medium,medium
+E-3N74W,71,22,left school early,medium,low
+E-G4OK2,109,35,postgrad,high,low
+E-9G7HS,36,57,left school early,medium,low
+E-BYDKN,85,60,postgrad,medium,low
+E-IYJKL,64,43,GCSEs,medium,high
+E-2SQ8X,24,16,left school early,medium,medium
+E-GW31G,81,66,GCSEs,low,medium
+E-GLCSX,108,16,GCSEs,low,low
+E-UYZY1,117,50,degree,medium,medium
+E-M3G7N,83,62,GCSEs,low,high
+E-E237W,22,21,left school early,medium,medium
+E-2PXGX,130,23,degree,medium,low
+E-TONUB,119,32,degree,low,low
+E-GZGU9,60,59,A-levels,high,high
+E-WKQFS,105,45,postgrad,high,medium
+E-JKLOQ,72,26,GCSEs,medium,high
+E-C99AF,56,67,degree,high,low
+E-PZT3E,109,42,degree,low,medium
+E-GVF6L,81,59,degree,low,low
+E-2PPCU,120,41,degree,high,low
+E-MU6FG,63,47,A-levels,low,low
+E-2RVTA,109,20,A-levels,medium,low
+E-DWY7U,76,40,A-levels,medium,medium
+E-V1R7E,131,38,degree,low,medium
+E-9DKYA,75,66,A-levels,medium,high
+E-FVDDW,45,59,GCSEs,low,high
+E-WZL3H,116,64,degree,low,high
+E-TWG6N,138,66,postgrad,medium,high
+E-UYRLB,73,66,GCSEs,medium,low
+E-4IKMO,39,63,left school early,medium,high
+E-JTXA9,55,66,left school early,high,low
+E-GAN4E,118,42,postgrad,medium,low
+E-Y7HAT,8,64,none,medium,medium
+E-N1GPT,27,45,left school early,medium,low
+E-URPHB,136,26,postgrad,low,high
+E-9JSU0,86,43,A-levels,medium,medium
+E-LUOG5,99,61,left school early,medium,medium
+E-2HPNW,105,36,degree,high,high
+E-U35BE,62,34,degree,medium,low
+E-KK5FI,100,37,A-levels,low,medium
+E-E7QYO,85,23,degree,medium,low
+E-SB7X6,69,44,A-levels,medium,medium
+E-WU652,105,68,A-levels,high,high
+E-QS3H4,57,70,none,medium,medium
+E-LAOQT,107,57,GCSEs,medium,medium
+E-MK563,133,64,postgrad,low,medium
+E-Y8KYL,74,57,GCSEs,medium,low
+E-4TMXD,24,45,none,medium,medium
+E-ETZ47,62,30,A-levels,low,low
+E-4A6I2,117,45,postgrad,medium,medium
+E-IHO2K,12,39,GCSEs,medium,low
+E-L2WTV,47,50,none,medium,medium
+E-7XEHD,26,56,none,medium,high
+E-S9L3X,135,57,postgrad,high,low
+E-PNEGC,68,37,degree,medium,medium
+E-XZR2L,26,29,none,medium,low
+E-M9YX0,51,65,GCSEs,medium,medium
+E-Z89FT,67,43,none,low,medium
+E-CFTUX,117,44,postgrad,medium,medium
+E-EVG9Y,55,45,GCSEs,medium,low
+E-DXA1F,35,63,none,low,low
+E-GN6ZV,14,44,none,medium,low
+E-58ST4,136,53,postgrad,high,low
+E-5T5BF,116,53,postgrad,medium,medium
+E-P7KYK,113,63,degree,medium,medium
+E-D99VH,12,44,none,low,medium
+E-MGILB,1,27,none,high,medium
+E-0U2BL,60,27,none,low,high
+E-8S1A7,89,32,A-levels,low,high
+E-F1MJQ,134,61,postgrad,medium,medium
+E-DPF1H,28,41,none,medium,medium
+E-PL990,23,18,A-levels,high,medium
+E-GBYJD,137,48,postgrad,medium,low
+E-DI07H,41,22,GCSEs,medium,high
+E-KVCBF,43,69,none,medium,low
+E-J8GI5,121,27,A-levels,high,low
+E-GC3WJ,14,60,none,medium,medium
+E-R1YW3,16,69,none,low,high
+E-4I42A,41,29,none,high,low
+E-QN3T7,53,40,left school early,high,medium
+E-CWU43,109,58,GCSEs,low,medium
+E-T69UA,137,54,postgrad,low,low
+E-1IPSQ,84,61,degree,medium,medium
+E-2DWA5,33,38,left school early,low,high
+E-WB0DZ,24,27,none,high,medium
+E-AA7H7,93,56,postgrad,low,low
+E-FZVE9,39,32,left school early,medium,medium
+E-J2XX2,42,39,GCSEs,low,medium
+E-3A1MI,10,45,none,medium,low
+E-QXX99,20,64,none,high,medium
+E-6ACAP,66,34,GCSEs,medium,high
+E-ISDX9,77,40,GCSEs,medium,high
+E-JSIIA,99,60,postgrad,medium,high
+E-0V4GI,106,29,degree,high,high
+E-6BA4I,120,60,degree,medium,high
+E-F93AX,94,27,degree,high,high
+E-EFRJY,68,16,left school early,high,medium
+E-91ZPK,79,65,GCSEs,medium,medium
+E-TKRFX,121,24,postgrad,medium,medium
+E-4B9UO,23,51,none,low,medium
+E-AHLJ2,49,43,GCSEs,low,medium
+E-NUTT1,114,20,A-levels,medium,low
+E-IQD4X,57,29,A-levels,low,low
+E-4G22U,12,31,none,medium,medium
+E-DJKDF,59,69,none,medium,high
+E-EJBF7,50,57,degree,medium,low
+E-LRZJZ,61,51,postgrad,medium,low
+E-XOEAN,106,58,GCSEs,high,low
+E-PF322,33,24,GCSEs,medium,high
+E-WALJZ,93,20,A-levels,low,low
+E-F52UH,122,23,postgrad,medium,medium
+E-V94X2,95,56,postgrad,medium,low
+E-IJESG,68,29,GCSEs,medium,high
+E-POTFC,68,53,GCSEs,high,high
+E-L84PO,15,64,none,medium,high
+E-12O0V,98,57,postgrad,low,medium
+E-QXZLV,98,17,GCSEs,high,low
+E-FRI8M,126,17,GCSEs,medium,low
+E-875I6,28,45,none,high,medium
+E-LHZZ3,5,60,none,medium,high
+E-4W9RS,105,23,postgrad,high,low
+E-GQO67,126,42,postgrad,low,high
+E-F26B4,26,65,none,high,medium
+E-2R5MU,78,58,degree,low,medium
+E-HGP8I,8,19,none,high,medium
+E-HYC1R,111,30,degree,medium,high
+E-THSXO,119,65,degree,high,medium
+E-WWJPG,63,49,degree,high,high
+E-S1AWP,136,53,postgrad,high,medium

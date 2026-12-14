@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-TZEGY,74,22,A-levels,medium,low,mixed,entertainment and gaming / elderly people and care / health and medicine,a sweeping claim about the past
+E-HBPX5,17,37,left school early,medium,high,mixed,farming and food / education and schools / shopping and money,a short quote-like saying or common phrase
+E-FGIHY,85,16,GCSEs,medium,medium,mixed,work and jobs / the environment / farming and food,a statistic or fact (possibly vague)
+E-D7TU9,10,25,none,high,low,agree,elderly people and care / communication / phones / entertainment and gaming,a comparison with how things used to be
+E-ROM3Z,14,64,none,medium,medium,disagree,"crime, privacy and surveillance / politics and news / work and jobs",a short quote-like saying or common phrase
+E-7CQKD,128,46,degree,medium,medium,disagree,health and medicine / sport / shopping and money,straight into one example
+E-X8C28,64,36,GCSEs,high,medium,mixed,the environment / elderly people and care / shopping and money,a definition of technology
+E-P3WJR,1,17,none,medium,low,mixed,friendships and family / social media and mental health / communication / phones,a comparison with how things used to be
+E-ILAZC,50,26,none,low,low,mixed,politics and news / transport and travel / social media and mental health,a sweeping claim about the past
+E-P4E8T,71,20,A-levels,medium,high,mixed,war and weapons / social media and mental health / education and schools,a question to the reader
+E-E2L2F,5,34,left school early,high,medium,mixed,the environment / war and weapons / communication / phones,a statistic or fact (possibly vague)
+E-JSCSF,25,63,A-levels,medium,low,agree,work and jobs / communication / phones / politics and news,a sweeping claim about the past
+E-11V8P,66,25,postgrad,low,medium,mixed,war and weapons / work and jobs / health and medicine,an everyday scene
+E-L57Y9,1,65,none,low,medium,mixed,"work and jobs / education and schools / crime, privacy and surveillance",a short quote-like saying or common phrase
+E-6HHR8,54,53,GCSEs,high,low,mixed,the environment / friendships and family / farming and food,a blunt one-line opinion
+E-7TUJG,43,56,none,medium,low,mixed,shopping and money / the environment / social media and mental health,a concession before the opinion
+E-GPPR8,24,48,none,medium,low,mixed,elderly people and care / transport and travel / health and medicine,a definition of technology
+E-A51LI,117,39,degree,high,low,mixed,transport and travel / entertainment and gaming / politics and news,a personal anecdote
+E-7WI57,121,46,A-levels,medium,low,mixed,sport / communication / phones / health and medicine,a blunt one-line opinion
+E-61II4,32,54,GCSEs,high,medium,agree,work and jobs / sport / education and schools,straight into one example
+E-4VPAA,84,31,degree,low,medium,disagree,war and weapons / transport and travel / social media and mental health,an everyday scene
+E-25U3P,124,64,degree,high,medium,disagree,"shopping and money / education and schools / crime, privacy and surveillance",a blunt one-line opinion
+E-R4VXL,79,64,A-levels,low,low,mixed,social media and mental health / friendships and family / war and weapons,a comparison with how things used to be
+E-FKR26,131,45,postgrad,high,medium,mixed,elderly people and care / education and schools / shopping and money,a blunt one-line opinion
+E-6R08X,76,23,postgrad,medium,low,mixed,friendships and family / politics and news / elderly people and care,a question to the reader

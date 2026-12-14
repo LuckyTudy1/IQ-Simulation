@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-F1GP1,69,33,left school early,high,medium,disagree,elderly people and care / politics and news / work and jobs,a blunt one-line opinion
+E-XLQP5,65,24,GCSEs,medium,medium,mixed,"elderly people and care / crime, privacy and surveillance / health and medicine",a personal anecdote
+E-J2CIE,40,60,A-levels,low,low,agree,shopping and money / health and medicine / education and schools,a concession before the opinion
+E-4S1UQ,20,61,none,low,medium,mixed,"friendships and family / crime, privacy and surveillance / sport",a blunt one-line opinion
+E-EJAN6,21,43,none,medium,low,disagree,farming and food / work and jobs / social media and mental health,a statistic or fact (possibly vague)
+E-SQJVF,81,38,degree,high,low,agree,"crime, privacy and surveillance / transport and travel / social media and mental health",a blunt one-line opinion
+E-X76RK,71,49,GCSEs,high,medium,mixed,the environment / transport and travel / shopping and money,a short quote-like saying or common phrase
+E-CON4R,118,22,A-levels,low,high,disagree,"crime, privacy and surveillance / the environment / communication / phones",straight into one example
+E-RZXHM,28,57,none,medium,low,disagree,sport / work and jobs / farming and food,a statistic or fact (possibly vague)
+E-IL68U,31,44,none,high,medium,mixed,shopping and money / entertainment and gaming / transport and travel,a sweeping claim about the past
+E-5F3DX,127,54,postgrad,medium,medium,mixed,health and medicine / shopping and money / farming and food,restating the statement in own words
+E-AQL06,65,60,left school early,low,medium,agree,transport and travel / work and jobs / shopping and money,a blunt one-line opinion
+E-6Z6CC,19,22,none,medium,medium,mixed,education and schools / politics and news / farming and food,a blunt one-line opinion
+E-Z0SHZ,91,53,degree,high,high,mixed,communication / phones / politics and news / farming and food,an everyday scene
+E-DLQ9E,119,40,postgrad,low,low,disagree,sport / social media and mental health / health and medicine,an everyday scene
+E-94DFR,131,35,degree,low,medium,agree,communication / phones / entertainment and gaming / elderly people and care,a question to the reader
+E-5ITPQ,73,25,degree,high,low,mixed,social media and mental health / farming and food / sport,a definition of technology
+E-ETCHB,1,67,none,medium,medium,mixed,farming and food / elderly people and care / entertainment and gaming,an everyday scene
+E-JSPKE,38,54,GCSEs,low,medium,mixed,politics and news / the environment / elderly people and care,a sweeping claim about the past
+E-58L9K,38,44,left school early,medium,medium,agree,shopping and money / health and medicine / transport and travel,a question to the reader
+E-L4UWN,39,50,none,medium,medium,mixed,education and schools / friendships and family / transport and travel,a short quote-like saying or common phrase
+E-5I78U,21,39,none,medium,medium,agree,"crime, privacy and surveillance / transport and travel / the environment",a personal anecdote
+E-9XFZA,36,53,GCSEs,medium,high,mixed,the environment / entertainment and gaming / elderly people and care,a blunt one-line opinion
+E-8F6KJ,122,67,postgrad,medium,medium,mixed,friendships and family / work and jobs / politics and news,a comparison with how things used to be
+E-8PT4M,110,65,A-levels,medium,high,disagree,"crime, privacy and surveillance / war and weapons / social media and mental health",an everyday scene
