@@ -231,13 +231,20 @@ iq_essay_test/
   results/         iq_scores.csv / iq_scores.md (all 1,000 rows, sorted by IQ),
                    report.md (full analysis), iq_vs_mark.png (chart), chat_list.txt
   scripts/         setup_writers.py, make_order.py, merge_marks.py, analyse.py,
-                   rename_essays.py, build_search_data.py, search_essays.py (CLI search)
-search/            index.html (search engine) + data.js (all 1,000 essays and marks)
+                   rename_essays.py, build_search_data.py, make_standalone.py, search_essays.py (CLI)
+search/            index.html + data.js (search engine), essay-search-standalone.html (same thing in one file)
+index.html         redirects to search/ when served as a website
 ```
 
 The full table of every essay (ID, IQ, profile, five criterion marks, total, grade, judge comment) is in [`iq_essay_test/results/iq_scores.md`](iq_essay_test/results/iq_scores.md) and as CSV in [`iq_essay_test/results/iq_scores.csv`](iq_essay_test/results/iq_scores.csv).
 
 ## Search the essays
+
+**Three ways to open the search engine**
+
+1. **Download one file (easiest):** open [`search/essay-search-standalone.html`](search/essay-search-standalone.html) on GitHub, click the **Download raw file** button (the down-arrow icon, top right of the file view), then double-click the downloaded file. It is self-contained and works offline.
+2. **Download the whole repo:** green **Code** button, **Download ZIP**, unzip, open `search/index.html`.
+3. **As a website (GitHub Pages):** if Pages is switched on (repo **Settings → Pages → Deploy from a branch → branch `claude/passfield-stores-website-nbln38`, folder `/ (root)`**), the search runs at <https://luckytudy1.github.io/passfieldstores/>. Viewing `index.html` in GitHub's normal file view only shows its source code, which is why Pages or a download is needed.
 
 Open [`search/index.html`](search/index.html) in a browser (download or clone the repo, then double-click it; it works offline, no server needed, and `data.js` must sit next to it). It holds all 1,000 essays and their marks.
 
