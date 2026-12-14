@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-QGEVK,46,18,left school early,medium,medium,mixed,"crime, privacy and surveillance / the environment / politics and news",a question to the reader
+E-F1F1L,46,53,none,medium,medium,mixed,politics and news / work and jobs / the environment,a question to the reader
+E-VYV2V,27,63,none,low,low,mixed,friendships and family / transport and travel / entertainment and gaming,straight into one example
+E-Y1LWN,114,25,degree,medium,medium,mixed,sport / health and medicine / war and weapons,restating the statement in own words
+E-MHLD9,71,60,degree,medium,high,agree,sport / the environment / friendships and family,a sweeping claim about the past
+E-8NL4I,78,68,A-levels,medium,medium,disagree,farming and food / war and weapons / entertainment and gaming,a concession before the opinion
+E-O0TRD,40,52,none,low,medium,agree,health and medicine / sport / shopping and money,restating the statement in own words
+E-S80QM,59,40,GCSEs,medium,low,agree,farming and food / work and jobs / entertainment and gaming,a blunt one-line opinion
+E-DANTN,98,29,degree,medium,low,disagree,communication / phones / farming and food / shopping and money,a blunt one-line opinion
+E-7CETE,103,26,postgrad,high,low,disagree,"work and jobs / health and medicine / crime, privacy and surveillance",a blunt one-line opinion
+E-4BVN8,119,52,degree,low,medium,mixed,"farming and food / elderly people and care / crime, privacy and surveillance",a personal anecdote
+E-LMMDP,99,50,A-levels,medium,low,disagree,entertainment and gaming / education and schools / shopping and money,a statistic or fact (possibly vague)
+E-NE9NN,108,19,A-levels,medium,medium,mixed,"education and schools / entertainment and gaming / crime, privacy and surveillance",a blunt one-line opinion
+E-PWZ6D,78,70,degree,medium,medium,agree,sport / transport and travel / elderly people and care,an everyday scene
+E-BJD8B,104,48,GCSEs,high,low,mixed,work and jobs / war and weapons / education and schools,an everyday scene
+E-GG7JP,53,42,A-levels,high,medium,mixed,friendships and family / sport / education and schools,a short quote-like saying or common phrase
+E-51VG7,77,40,degree,high,low,disagree,work and jobs / elderly people and care / sport,a comparison with how things used to be
+E-TQD4K,74,25,degree,medium,low,agree,shopping and money / war and weapons / entertainment and gaming,a sweeping claim about the past
+E-S4IHR,37,50,left school early,low,medium,mixed,"health and medicine / education and schools / crime, privacy and surveillance",a blunt one-line opinion
+E-2XF7Y,82,55,degree,medium,medium,mixed,shopping and money / war and weapons / education and schools,a sweeping claim about the past
+E-C2QWF,91,58,postgrad,medium,high,mixed,education and schools / entertainment and gaming / friendships and family,a question to the reader
+E-K2C0X,138,53,postgrad,high,medium,mixed,farming and food / sport / communication / phones,a blunt one-line opinion
+E-JI8QL,115,28,postgrad,medium,low,disagree,communication / phones / health and medicine / entertainment and gaming,a question to the reader
+E-OD4K7,132,24,postgrad,medium,medium,mixed,the environment / elderly people and care / communication / phones,a short quote-like saying or common phrase
+E-HN00C,102,63,degree,high,medium,mixed,farming and food / war and weapons / education and schools,a personal anecdote

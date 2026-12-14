@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-ZFXZ3,62,23,left school early,low,medium,disagree,politics and news / farming and food / education and schools,an everyday scene
+E-ZB4K8,47,45,left school early,low,medium,mixed,elderly people and care / shopping and money / farming and food,a short quote-like saying or common phrase
+E-QTMJ7,98,28,GCSEs,low,medium,mixed,transport and travel / shopping and money / war and weapons,an everyday scene
+E-S0LI0,124,65,postgrad,medium,medium,mixed,friendships and family / work and jobs / war and weapons,a concession before the opinion
+E-IY0X8,138,69,postgrad,medium,high,mixed,sport / communication / phones / elderly people and care,a personal anecdote
+E-QYXGO,140,59,postgrad,medium,low,mixed,"entertainment and gaming / the environment / crime, privacy and surveillance",a sweeping claim about the past
+E-LO7CZ,138,47,postgrad,medium,low,mixed,friendships and family / farming and food / work and jobs,a question to the reader
+E-WN2T3,108,39,degree,medium,low,mixed,sport / elderly people and care / friendships and family,a personal anecdote
+E-S4MGB,119,56,postgrad,high,medium,mixed,elderly people and care / sport / entertainment and gaming,a concession before the opinion
+E-3WE8Z,64,52,GCSEs,medium,low,mixed,entertainment and gaming / politics and news / education and schools,a comparison with how things used to be
+E-J4WCO,79,31,left school early,low,low,agree,politics and news / sport / transport and travel,restating the statement in own words
+E-CQ23Q,110,17,GCSEs,high,high,agree,the environment / shopping and money / elderly people and care,an everyday scene
+E-A9K04,120,46,degree,medium,high,disagree,entertainment and gaming / shopping and money / sport,straight into one example
+E-LGSRI,70,70,GCSEs,high,medium,mixed,friendships and family / entertainment and gaming / transport and travel,a definition of technology
+E-DZ26F,34,47,A-levels,low,medium,mixed,social media and mental health / education and schools / sport,a concession before the opinion
+E-FI6ER,91,59,postgrad,medium,low,mixed,elderly people and care / politics and news / health and medicine,a personal anecdote
+E-L7CVF,36,19,left school early,medium,medium,disagree,communication / phones / the environment / shopping and money,a blunt one-line opinion
+E-G5MGC,42,47,left school early,low,high,disagree,war and weapons / elderly people and care / entertainment and gaming,an everyday scene
+E-DBZ7F,19,31,left school early,medium,low,agree,"health and medicine / politics and news / crime, privacy and surveillance",a question to the reader
+E-244KO,138,48,postgrad,medium,high,agree,war and weapons / social media and mental health / work and jobs,a sweeping claim about the past
+E-S0YF9,41,32,none,medium,high,mixed,health and medicine / sport / transport and travel,a sweeping claim about the past
+E-364V0,13,60,left school early,medium,medium,mixed,health and medicine / farming and food / education and schools,restating the statement in own words
+E-S2II0,63,39,postgrad,medium,low,mixed,communication / phones / health and medicine / sport,a concession before the opinion
+E-34OOJ,21,25,none,medium,medium,agree,sport / transport and travel / health and medicine,straight into one example
+E-TUIK1,19,59,none,medium,medium,mixed,friendships and family / shopping and money / health and medicine,a short quote-like saying or common phrase

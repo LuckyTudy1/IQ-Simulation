@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-OF2TX,39,57,A-levels,medium,medium,mixed,elderly people and care / politics and news / education and schools,a personal anecdote
+E-XCZD9,87,39,left school early,medium,low,agree,health and medicine / elderly people and care / shopping and money,a blunt one-line opinion
+E-3SQ3D,72,54,GCSEs,medium,medium,disagree,the environment / war and weapons / education and schools,a question to the reader
+E-XFQEB,54,56,degree,high,high,mixed,friendships and family / farming and food / politics and news,a question to the reader
+E-QIRRQ,57,52,left school early,medium,medium,mixed,social media and mental health / transport and travel / shopping and money,a question to the reader
+E-N5F62,4,64,none,low,high,mixed,entertainment and gaming / sport / communication / phones,a personal anecdote
+E-1GXI9,68,38,degree,medium,high,mixed,entertainment and gaming / work and jobs / farming and food,restating the statement in own words
+E-Y7DMS,117,16,GCSEs,medium,high,mixed,communication / phones / the environment / politics and news,a concession before the opinion
+E-XPAKF,123,42,postgrad,medium,medium,disagree,work and jobs / health and medicine / social media and mental health,a blunt one-line opinion
+E-QEEB6,115,23,degree,low,high,mixed,the environment / education and schools / elderly people and care,a sweeping claim about the past
+E-QTFZN,133,25,postgrad,medium,high,agree,war and weapons / health and medicine / social media and mental health,a question to the reader
+E-1KAUP,105,18,A-levels,low,low,mixed,war and weapons / the environment / politics and news,a short quote-like saying or common phrase
+E-W1RDE,130,45,postgrad,low,medium,disagree,shopping and money / entertainment and gaming / communication / phones,a statistic or fact (possibly vague)
+E-AQNPE,63,70,A-levels,medium,low,agree,war and weapons / shopping and money / entertainment and gaming,straight into one example
+E-Q4SVH,63,70,GCSEs,medium,high,mixed,"politics and news / crime, privacy and surveillance / communication / phones",a definition of technology
+E-F5VLU,125,18,A-levels,high,low,mixed,elderly people and care / social media and mental health / the environment,a short quote-like saying or common phrase
+E-IQXPO,49,48,none,medium,medium,mixed,elderly people and care / war and weapons / work and jobs,a personal anecdote
+E-6IZED,105,56,postgrad,medium,medium,mixed,transport and travel / shopping and money / friendships and family,a blunt one-line opinion
+E-ET83Z,119,23,left school early,medium,high,mixed,elderly people and care / health and medicine / social media and mental health,restating the statement in own words
+E-L34LI,29,21,A-levels,medium,high,mixed,sport / the environment / health and medicine,a short quote-like saying or common phrase
+E-EQOXF,126,25,degree,medium,low,mixed,entertainment and gaming / communication / phones / social media and mental health,a personal anecdote
+E-OONR0,139,16,GCSEs,medium,medium,mixed,work and jobs / elderly people and care / social media and mental health,straight into one example
+E-M9RIT,33,42,none,high,low,mixed,education and schools / transport and travel / work and jobs,a definition of technology
+E-V4B1K,119,69,postgrad,medium,high,agree,social media and mental health / communication / phones / shopping and money,a statistic or fact (possibly vague)
+E-CQN0B,68,29,left school early,medium,medium,agree,"farming and food / crime, privacy and surveillance / education and schools",restating the statement in own words

@@ -1,0 +1,26 @@
+essay_id,iq,age,education,effort,interest,stance_hint,areas_hint,opening_hint
+E-XYXL2,130,58,postgrad,high,low,agree,war and weapons / elderly people and care / sport,a concession before the opinion
+E-HTZ45,82,50,GCSEs,medium,low,mixed,social media and mental health / shopping and money / health and medicine,a concession before the opinion
+E-FZ6RX,86,24,degree,medium,low,mixed,friendships and family / sport / farming and food,a sweeping claim about the past
+E-HTUCR,59,61,A-levels,high,low,mixed,war and weapons / transport and travel / farming and food,a short quote-like saying or common phrase
+E-8A170,73,66,A-levels,high,medium,agree,elderly people and care / social media and mental health / shopping and money,an everyday scene
+E-DZ95J,117,18,A-levels,high,high,agree,communication / phones / farming and food / transport and travel,straight into one example
+E-QE536,30,46,left school early,medium,low,disagree,shopping and money / health and medicine / education and schools,straight into one example
+E-8DE4C,125,40,postgrad,low,medium,mixed,transport and travel / sport / education and schools,a definition of technology
+E-9C2MU,59,47,GCSEs,medium,medium,mixed,"crime, privacy and surveillance / friendships and family / communication / phones",an everyday scene
+E-MSTP3,111,18,A-levels,low,low,mixed,"war and weapons / elderly people and care / crime, privacy and surveillance",a blunt one-line opinion
+E-4FJ7R,6,58,none,medium,low,disagree,sport / politics and news / transport and travel,restating the statement in own words
+E-JGDSY,96,46,postgrad,medium,low,mixed,elderly people and care / social media and mental health / sport,a personal anecdote
+E-L4EBE,85,28,postgrad,low,medium,mixed,elderly people and care / politics and news / war and weapons,a definition of technology
+E-JCTVF,113,33,A-levels,medium,medium,mixed,entertainment and gaming / health and medicine / elderly people and care,a sweeping claim about the past
+E-03EH5,98,51,degree,medium,low,agree,social media and mental health / sport / war and weapons,a short quote-like saying or common phrase
+E-3NVJU,139,27,postgrad,medium,high,agree,politics and news / communication / phones / health and medicine,straight into one example
+E-SBP1Z,65,67,postgrad,medium,medium,mixed,work and jobs / sport / war and weapons,a question to the reader
+E-45KE5,6,28,none,medium,low,mixed,war and weapons / farming and food / social media and mental health,a statistic or fact (possibly vague)
+E-HQEYO,126,58,postgrad,high,medium,agree,health and medicine / education and schools / entertainment and gaming,a definition of technology
+E-F2XF8,15,30,none,medium,medium,disagree,"politics and news / crime, privacy and surveillance / elderly people and care",a definition of technology
+E-92YWO,98,69,postgrad,high,low,mixed,friendships and family / social media and mental health / sport,a definition of technology
+E-II7KB,51,30,left school early,high,medium,mixed,"work and jobs / crime, privacy and surveillance / transport and travel",a sweeping claim about the past
+E-WEZC1,42,40,left school early,medium,low,mixed,education and schools / elderly people and care / politics and news,a statistic or fact (possibly vague)
+E-X6APK,104,35,A-levels,medium,medium,mixed,politics and news / friendships and family / social media and mental health,an everyday scene
+E-TFS2Y,84,37,degree,high,high,disagree,politics and news / farming and food / communication / phones,a blunt one-line opinion
