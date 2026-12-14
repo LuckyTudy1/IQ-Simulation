@@ -410,7 +410,7 @@ function writeHash() {
     p.set(k, typeof DEF[k] === 'boolean' ? (state[k] ? '1' : '0') : state[k]);
   }
   const h = p.toString();
-  history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+  try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch (e) { /* sandboxed viewers may forbid this */ }
 }
 
 // ---------- build static UI ----------
