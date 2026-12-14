@@ -223,17 +223,40 @@ Five earlier scripts were re-marked blind at each of the five checkpoints (posit
 ```
 iq_essay_test/
   exam/            question.md, mark_scheme.md
-  essays/          1,000 essays, one .txt per person (e.g. E-7K2QX.txt); essay text only
+  essays/          1,000 essays, one .txt per person, named IQ<nnn>_<ID>.txt (e.g. IQ087_E-7K2QX.txt); essay text only
   marks/           marks.csv (judge output), calibration.md (anchors + drift log),
                    order.txt (marking order), parts/ remarks/ batches/ (working files)
   _sealed/         writers.csv = the IQ key (opened only after marking), writer_hints.csv
   _writer_batches/ the 40 writer input files and the writer rules
   results/         iq_scores.csv / iq_scores.md (all 1,000 rows, sorted by IQ),
                    report.md (full analysis), iq_vs_mark.png (chart), chat_list.txt
-  scripts/         setup_writers.py, make_order.py, merge_marks.py, analyse.py
+  scripts/         setup_writers.py, make_order.py, merge_marks.py, analyse.py,
+                   rename_essays.py, build_search_data.py, search_essays.py (CLI search)
+search/            index.html (search engine) + data.js (all 1,000 essays and marks)
 ```
 
 The full table of every essay (ID, IQ, profile, five criterion marks, total, grade, judge comment) is in [`iq_essay_test/results/iq_scores.md`](iq_essay_test/results/iq_scores.md) and as CSV in [`iq_essay_test/results/iq_scores.csv`](iq_essay_test/results/iq_scores.csv).
+
+## Search the essays
+
+Open [`search/index.html`](search/index.html) in a browser (download or clone the repo, then double-click it; it works offline, no server needed, and `data.js` must sit next to it). It holds all 1,000 essays and their marks.
+
+- **Search box:** words (all must appear), `"exact phrase"`, `phone OR mobile`, `-exclude`, wildcards (`tech*`, `wom?n`), an optional typo-tolerant mode (the essays contain real misspellings) and a choice of whole-word / word-start / anywhere matching. Search essay text, judge comments, and/or the ID and file name (`E-7K2QX`, `IQ087`).
+- **Field filters in the box:** `iq:80..100`, `iq:>=120`, `total:>40`, `grade:A*`, `grade:A,B`, `-grade:U`, `edu:degree`, `effort:low`, `interest:high`, `age:30..40`, `words:0`, `words:<50`, `gap:<-8`, and per-criterion `response:>=8`, `argument:<5`, `evidence`, `structure`, `expression`.
+- **Side panel:** IQ range and band chips, mark range, grade / education / effort / interest checkboxes, age, word count (with *empty* / *short* / *long* presets), criterion ranges, and a "much lower / higher than IQ peers" gap filter.
+- **Sorting:** IQ, total, any single criterion, mark vs IQ-expected, surprise size, word count, age, ID or file name, ascending or descending, or best match first when you are searching text.
+- **Results:** live count, mean/median mark, grade distribution and an IQ-vs-mark scatter that highlights the current results; highlighted snippets; click a row for the full essay, criterion bars, the judge's comment and previous / next (arrow keys); CSV and JSON export; your search is kept in the URL so it can be bookmarked; press `/` to focus the search box.
+
+Command line equivalent (prints metadata only, never essay text):
+
+```bash
+python3 iq_essay_test/scripts/search_essays.py --iq 100-114 --grade A,B --sort total --desc --limit 10
+python3 iq_essay_test/scripts/search_essays.py --text "social media" --effort low
+```
+
+`gap` = total mark minus the median mark of all essays within ±4 IQ points (negative = marked lower than IQ peers). `build_search_data.py` regenerates `search/data.js` from the results and essays.
+
+**File names:** while writing and marking, the essay files were named by random ID only (`E-7K2QX.txt`), so the judges could not see IQ. After marking and unblinding, `scripts/rename_essays.py` renamed them to `IQ<nnn>_<ID>.txt`. The ID is the serial code and links every file to its row in the results.
 
 ## Reproducing it
 

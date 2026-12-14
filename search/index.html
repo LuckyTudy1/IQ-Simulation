@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IQ essay explorer — search 1,000 blind-marked essays</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f7f9; --surface:#ffffff; --surface2:#f0f2f5; --line:#e3e6ea; --text:#191919; --text2:#5f6670; --text3:#8a919a;
+  --accent:#257de0; --accent-ink:#ffffff; --accent-soft:#e6f0fc; --warn:#f47230; --hl:#fff2a8; --hl-ink:#191919;
+  --g0:#0b3d91; --g1:#1558b8; --g2:#257de0; --g3:#5a9fe8; --g4:#8dbcf0; --g5:#bcd6f6; --g6:#e1ecfb;
+  --shadow:0 1px 2px rgba(0,0,0,.06), 0 4px 14px rgba(0,0,0,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme: dark;
+    --bg:#121417; --surface:#1a1d21; --surface2:#23272d; --line:#2e333a; --text:#efefef; --text2:#a4abb4; --text3:#767e88;
+    --accent:#338ced; --accent-ink:#0c0d0f; --accent-soft:#1c2b3f; --warn:#e76624; --hl:#6b5d10; --hl-ink:#fff7d1;
+    --g0:#7fb2f2; --g1:#5a9fe8; --g2:#338ced; --g3:#2b6fbd; --g4:#25578f; --g5:#1d4067; --g6:#182c47;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 4px 14px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--accent)}
+header.top{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 20px 10px;box-shadow:var(--shadow)}
+.title-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+h1{margin:0;font-size:18px;font-weight:650;letter-spacing:-.01em}
+.sub{color:var(--text2);font-size:13px}
+.searchrow{display:flex;gap:8px}
+#q{flex:1;min-width:0;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface2);font-size:15px;outline:none}
+#q:focus{border-color:var(--accent);background:var(--surface)}
+.btn{padding:9px 13px;border:1px solid var(--line);background:var(--surface);border-radius:9px;font-size:13px;white-space:nowrap}
+.btn:hover{background:var(--surface2)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.opts{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:8px;font-size:13px;color:var(--text2)}
+.opts label{display:inline-flex;gap:5px;align-items:center}
+.opts select{padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.tryrow{margin-top:7px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--text3)}
+.chip{padding:3px 9px;border:1px solid var(--line);border-radius:99px;background:var(--surface2);font-size:12px;color:var(--text2)}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+main{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;padding:18px 20px 40px;max-width:1500px;margin:0 auto}
+aside{align-self:start;position:sticky;top:132px;max-height:calc(100vh - 150px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 14px 14px}
+aside h3{margin:14px 0 6px;font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--text2);font-weight:650}
+.pair{display:flex;gap:6px;align-items:center}
+.pair span{color:var(--text3)}
+input[type=number]{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--surface2);min-width:0}
+.checks{display:flex;flex-direction:column;gap:3px;font-size:14px}
+.checks.row{flex-direction:row;flex-wrap:wrap;gap:4px 12px}
+.checks label{display:flex;gap:6px;align-items:center}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+details.crit summary{cursor:pointer;font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--text2);font-weight:650;margin:14px 0 6px}
+.critgrid{display:grid;grid-template-columns:auto 1fr 1fr;gap:5px 6px;align-items:center;font-size:13px}
+#resetBtn{width:100%;margin-top:14px}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.count{font-weight:650;font-size:16px}
+.toolbar .grow{flex:1}
+.toolbar select{padding:7px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.stats{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;margin-bottom:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.kpis{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+.kpi b{display:block;font-size:19px;font-weight:650;letter-spacing:-.01em}
+.kpi span{font-size:11.5px;color:var(--text2);text-transform:uppercase;letter-spacing:.05em}
+.gbar{display:flex;height:22px;border-radius:6px;overflow:hidden;gap:2px;background:var(--surface)}
+.gbar div{min-width:2px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600}
+.glegend{display:flex;gap:12px;flex-wrap:wrap;margin-top:7px;font-size:12px;color:var(--text2)}
+.glegend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+canvas#scatter{width:100%;height:170px;display:block}
+.cardtitle{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--text2);font-weight:650;margin-bottom:6px}
+.res{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;outline:none}
+.res:hover,.res:focus-visible{border-color:var(--accent);box-shadow:var(--shadow)}
+.iqbox{text-align:center;border-right:1px solid var(--line);padding-right:10px}
+.iqbox small{display:block;font-size:10.5px;color:var(--text3);letter-spacing:.08em}
+.iqbox b{font-size:26px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.line1{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.id{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:600}
+.grade{display:inline-block;min-width:26px;text-align:center;padding:1px 7px;border-radius:6px;font-weight:700;font-size:12.5px}
+.g0{background:var(--g0);color:#fff}.g1{background:var(--g1);color:#fff}.g2{background:var(--g2);color:#fff}
+.g3{background:var(--g3);color:#0a1a2f}.g4{background:var(--g4);color:#0a1a2f}.g5{background:var(--g5);color:#0a1a2f}.g6{background:var(--g6);color:var(--text)}
+.total{font-weight:650;font-variant-numeric:tabular-nums}
+.meta{font-size:12.5px;color:var(--text2)}
+.gap{font-size:12px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.gap.lo{color:var(--warn);border-color:var(--warn)}
+.gap.hi{color:var(--accent);border-color:var(--accent)}
+.mini{display:flex;gap:10px;margin:7px 0 2px;flex-wrap:wrap}
+.mb{font-size:11px;color:var(--text2);display:flex;align-items:center;gap:5px}
+.mb i{display:block;width:44px;height:6px;border-radius:3px;background:var(--surface2);position:relative;overflow:hidden}
+.mb i u{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:3px}
+.comment{font-size:13px;color:var(--text2);font-style:italic;margin-top:4px}
+.snip{font-size:13.5px;margin-top:5px;color:var(--text)}
+.snip.empty{color:var(--text3);font-style:italic}
+mark{background:var(--hl);color:var(--hl-ink);border-radius:3px;padding:0 1px}
+.pager{display:flex;gap:6px;align-items:center;justify-content:center;margin:14px 0;flex-wrap:wrap}
+.pager button:disabled{opacity:.4;cursor:default}
+.nores{padding:50px 20px;text-align:center;color:var(--text2)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);padding:0;max-width:min(860px,94vw);width:100%;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.dhead{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface)}
+.dhead h2{margin:0;font-size:17px;flex:1;min-width:200px}
+.dbody{padding:14px 18px 20px;max-height:72vh;overflow:auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:12px}
+.fact{background:var(--surface2);border-radius:8px;padding:7px 10px}
+.fact span{display:block;font-size:11px;color:var(--text2);text-transform:uppercase;letter-spacing:.05em}
+.fact b{font-weight:600}
+.cbars{display:grid;gap:6px;margin:10px 0 14px}
+.cb{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:8px;font-size:13px}
+.cb i{display:block;height:9px;background:var(--surface2);border-radius:5px;overflow:hidden}
+.cb i u{display:block;height:100%;background:var(--accent)}
+.essay{white-space:pre-wrap;word-wrap:break-word;font:14.5px/1.6 Georgia,"Times New Roman",serif;background:var(--surface2);border-radius:10px;padding:14px 16px;margin:0}
+.essay.emptyfile{font-style:italic;color:var(--text3);font-family:inherit}
+.helpgrid{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13.5px}
+.helpgrid code,.kbd{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--surface2);padding:1px 6px;border-radius:5px;font-size:12.5px}
+.helpgrid code{cursor:pointer}
+.helpgrid code:hover{outline:1px solid var(--accent)}
+#filtersToggle{display:none}
+@media (max-width:980px){
+  main{grid-template-columns:1fr}
+  aside{position:static;max-height:none;display:none}
+  aside.open{display:block}
+  #filtersToggle{display:inline-block}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="title-row">
+    <h1>IQ essay explorer</h1>
+    <span class="sub" id="subtitle">1,000 simulated essays, blind-marked out of 50 — search by IQ, ID, text, profile, grade…</span>
+  </div>
+  <div class="searchrow">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="Search"
+      placeholder='Search essays…  e.g.  phone -facebook   "social media"   tech*   iq:80..100   grade:A*   E-7K2QX'>
+    <button class="btn" id="filtersToggle" type="button">Filters</button>
+    <button class="btn" id="helpBtn" type="button">Syntax</button>
+  </div>
+  <div class="opts">
+    <span>Search in:</span>
+    <label><input type="checkbox" data-k="fText"> essay text</label>
+    <label><input type="checkbox" data-k="fComment"> judge comment</label>
+    <label><input type="checkbox" data-k="fId"> ID / file name</label>
+    <label>Match
+      <select data-k="mode">
+        <option value="whole">whole words</option>
+        <option value="prefix">word starts</option>
+        <option value="partial">anywhere in word</option>
+      </select>
+    </label>
+    <label title="Finds near-spellings (1–2 letters off). Useful: essays contain real misspellings."><input type="checkbox" data-k="fuzzy"> typo-tolerant</label>
+  </div>
+  <div class="tryrow"><span>Try:</span><span id="tries" class="chips" style="margin:0"></span></div>
+</header>
+
+<main>
+  <aside id="filters" aria-label="Filters">
+    <h3>IQ</h3>
+    <div class="pair"><input type="number" data-k="iqMin" min="1" max="140" placeholder="min"><span>–</span><input type="number" data-k="iqMax" min="1" max="140" placeholder="max"></div>
+    <div class="chips" id="bandChips"></div>
+
+    <h3>Total mark (/50)</h3>
+    <div class="pair"><input type="number" data-k="tMin" min="0" max="50" placeholder="min"><span>–</span><input type="number" data-k="tMax" min="0" max="50" placeholder="max"></div>
+
+    <h3>Grade</h3>
+    <div class="checks row" id="gradeChecks"></div>
+
+    <h3>Mark vs IQ-expected (gap)</h3>
+    <div class="pair"><input type="number" data-k="gMin" placeholder="min"><span>–</span><input type="number" data-k="gMax" placeholder="max"></div>
+    <div class="chips">
+      <button class="chip" type="button" data-gap="low">Much lower (≤ −8)</button>
+      <button class="chip" type="button" data-gap="high">Much higher (≥ +8)</button>
+    </div>
+
+    <h3>Education</h3>
+    <div class="checks" id="eduChecks"></div>
+
+    <h3>Effort on the day</h3>
+    <div class="checks row" id="effortChecks"></div>
+
+    <h3>Interest in topic</h3>
+    <div class="checks row" id="interestChecks"></div>
+
+    <h3>Age</h3>
+    <div class="pair"><input type="number" data-k="ageMin" min="16" max="70" placeholder="min"><span>–</span><input type="number" data-k="ageMax" min="16" max="70" placeholder="max"></div>
+
+    <h3>Word count</h3>
+    <div class="pair"><input type="number" data-k="wMin" min="0" placeholder="min"><span>–</span><input type="number" data-k="wMax" min="0" placeholder="max"></div>
+    <div class="chips">
+      <button class="chip" type="button" data-words="empty">Empty</button>
+      <button class="chip" type="button" data-words="short">&lt; 50</button>
+      <button class="chip" type="button" data-words="mid">50–500</button>
+      <button class="chip" type="button" data-words="long">500+</button>
+    </div>
+    <div class="checks" style="margin-top:8px"><label><input type="checkbox" data-k="hideEmpty"> hide empty essays</label></div>
+
+    <details class="crit">
+      <summary>By criterion</summary>
+      <div class="critgrid" id="critGrid"></div>
+    </details>
+
+    <button class="btn" id="resetBtn" type="button">Reset all filters</button>
+  </aside>
+
+  <section aria-live="polite">
+    <div class="toolbar">
+      <span class="count" id="count"></span>
+      <span class="grow"></span>
+      <label class="meta">Sort
+        <select data-k="sort" id="sortSel"></select>
+      </label>
+      <button class="btn" id="dirBtn" type="button" title="Toggle ascending / descending">↑ low → high</button>
+      <label class="meta">Per page
+        <select data-k="size"><option>25</option><option>50</option><option>100</option><option>200</option></select>
+      </label>
+      <button class="btn" id="randBtn" type="button" title="Open a random essay from these results">Random</button>
+      <button class="btn" id="csvBtn" type="button" title="Download these results (without essay text) as CSV">CSV</button>
+      <button class="btn" id="jsonBtn" type="button" title="Download these results with essay text as JSON">JSON</button>
+    </div>
+    <div class="stats">
+      <div class="card">
+        <div class="kpis" id="kpis"></div>
+        <div class="cardtitle">Grades in these results</div>
+        <div class="gbar" id="gbar"></div>
+        <div class="glegend" id="glegend"></div>
+      </div>
+      <div class="card">
+        <div class="cardtitle">IQ vs mark (blue = these results)</div>
+        <canvas id="scatter"></canvas>
+      </div>
+    </div>
+    <div id="list"></div>
+    <div class="pager" id="pager"></div>
+  </section>
+</main>
+
+<dialog id="viewer" aria-label="Essay viewer">
+  <div class="dhead">
+    <h2 id="vTitle"></h2>
+    <button class="btn" id="vPrev" type="button" title="Previous result (←)">←</button>
+    <button class="btn" id="vNext" type="button" title="Next result (→)">→</button>
+    <button class="btn" id="vCopyFile" type="button">Copy file name</button>
+    <button class="btn" id="vCopyText" type="button">Copy text</button>
+    <button class="btn primary" id="vClose" type="button">Close</button>
+  </div>
+  <div class="dbody" id="vBody"></div>
+</dialog>
+
+<dialog id="help" aria-label="Search syntax">
+  <div class="dhead"><h2>Search syntax</h2><button class="btn primary" id="hClose" type="button">Close</button></div>
+  <div class="dbody">
+    <p class="meta">Click any example to try it. Everything combines with AND, and with the filters in the side panel.</p>
+    <div class="helpgrid">
+      <b>Words</b><span><code>technology phone</code> — both words must appear (whole words, any order)</span>
+      <b>Phrase</b><span><code>"social media"</code> — exact phrase</span>
+      <b>Either</b><span><code>phone OR mobile</code> — either word</span>
+      <b>Exclude</b><span><code>-facebook</code> or <code>-"social media"</code></span>
+      <b>Wildcard</b><span><code>tech*</code> (any ending) · <code>wom?n</code> (one letter)</span>
+      <b>Misspellings</b><span>tick <i>typo-tolerant</i> to find <code>tecnology</code>, <code>enviroment</code> and similar</span>
+      <b>ID / file</b><span><code>E-7K2QX</code> · <code>IQ087</code> · <code>id:7K2</code> (substring)</span>
+      <b>IQ</b><span><code>iq:87</code> · <code>iq:80..100</code> · <code>iq:&gt;=120</code> · <code>iq:&lt;50</code></span>
+      <b>Mark</b><span><code>total:&gt;=40</code> · <code>total:0</code> · <code>total:20..30</code></span>
+      <b>Grade</b><span><code>grade:A*</code> · <code>grade:A,B</code> · <code>-grade:U</code></span>
+      <b>Profile</b><span><code>edu:degree</code> · <code>effort:low</code> · <code>interest:high</code> · <code>age:30..40</code></span>
+      <b>Length</b><span><code>words:0</code> (empty) · <code>words:&lt;50</code> · <code>words:&gt;=700</code></span>
+      <b>Surprise</b><span><code>gap:&lt;-8</code> (mark far below what the IQ predicts) · <code>gap:&gt;=8</code></span>
+      <b>Criteria</b><span><code>response:&gt;=8</code> · <code>argument:&lt;5</code> · <code>evidence</code>, <code>structure</code>, <code>expression</code> (also <code>resp arg evid struct expr</code>)</span>
+      <b>Combine</b><span><code>iq:&gt;=110 effort:low "social media" gap:&lt;-5</code></span>
+    </div>
+    <p class="meta" style="margin-top:14px"><b>Keys:</b> <span class="kbd">/</span> focus search · <span class="kbd">←</span> <span class="kbd">→</span> previous / next essay in the viewer · <span class="kbd">Esc</span> close. The address bar keeps your search, so you can bookmark or share it.</p>
+    <p class="meta"><b>gap</b> = total mark minus the median mark of all essays within ±4 IQ points. Negative = marked lower than IQ peers.</p>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+(() => {
+'use strict';
+const D = window.ESSAY_DATA;
+if (!D) { document.body.innerHTML = '<p style="padding:2rem;font:16px system-ui">Could not load <code>data.js</code>. Keep <code>index.html</code> and <code>data.js</code> in the same folder.</p>'; return; }
+const R = D.rows, N = R.length;
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().replace(/[‘’`]/g, "'").replace(/'/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const GRADES = ['A*','A','B','C','D','E','U'];
+const gcls = g => 'g' + GRADES.indexOf(g);
+const EDU = ['none','left school early','GCSEs','A-levels','degree','postgrad'];
+const LEVELS = ['low','medium','high'];
+const CRIT = [['a','Response','response',10],['b','Argument','argument',15],['c','Evidence','evidence',10],['d','Structure','structure',8],['e','Expression','expression',7]];
+const BANDS = [[1,19],[20,34],[35,49],[50,69],[70,84],[85,99],[100,114],[115,129],[130,140]];
+const pad3 = n => String(n).padStart(3, '0');
+const fmtGap = g => (g > 0 ? '+' : g < 0 ? '−' : '') + Math.abs(g).toFixed(Math.abs(g) % 1 ? 1 : 0);
+
+// ---------- precompute + inverted indexes ----------
+R.forEach((r, i) => { r.i = i; r.n = norm(r.text); r.cn = norm(r.comment); r.idl = (r.file + ' ' + r.id).toLowerCase(); });
+function buildIndex(field) {
+  const vocab = new Map();
+  for (let i = 0; i < N; i++) {
+    const s = R[i][field]; if (!s) continue;
+    const cnt = new Map();
+    for (const t of s.split(' ')) cnt.set(t, (cnt.get(t) || 0) + 1);
+    for (const [t, c] of cnt) { let p = vocab.get(t); if (!p) { p = []; vocab.set(t, p); } p.push(i, c); }
+  }
+  return { vocab, words: [...vocab.keys()] };
+}
+const IX = { text: buildIndex('n'), comment: buildIndex('cn') };
+
+function lev(a, b, max) {
+  const la = a.length, lb = b.length;
+  if (Math.abs(la - lb) > max) return max + 1;
+  let prev = new Array(lb + 1); for (let j = 0; j <= lb; j++) prev[j] = j;
+  for (let i = 1; i <= la; i++) {
+    const cur = [i]; let rowMin = i;
+    for (let j = 1; j <= lb; j++) {
+      const v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charCodeAt(i - 1) === b.charCodeAt(j - 1) ? 0 : 1));
+      cur[j] = v; if (v < rowMin) rowMin = v;
+    }
+    if (rowMin > max) return max + 1;
+    prev = cur;
+  }
+  return prev[lb];
+}
+function expand(index, term, mode, fuzzy) {
+  const out = new Set(), w = index.words;
+  if (/[*?]/.test(term)) {
+    const re = new RegExp('^' + term.replace(/\*/g, '[a-z0-9]*').replace(/\?/g, '[a-z0-9]') + '$');
+    for (const x of w) if (re.test(x)) out.add(x);
+    return out;
+  }
+  if (index.vocab.has(term)) out.add(term);
+  if (mode === 'partial') { for (const x of w) if (x.includes(term)) out.add(x); }
+  else if (mode === 'prefix') { for (const x of w) if (x.startsWith(term)) out.add(x); }
+  if (fuzzy && term.length >= 4) {
+    const maxd = term.length >= 8 ? 2 : 1;
+    for (const x of w) if (lev(x, term, maxd) <= maxd) out.add(x);
+  }
+  if (out.size > 800) return new Set([...out].slice(0, 800));
+  return out;
+}
+
+// ---------- query parsing ----------
+const NUMF = {iq:'iq', total:'total', age:'age', words:'words', gap:'gap', response:'a', resp:'a', argument:'b', arg:'b', evidence:'c', evid:'c', structure:'d', struct:'d', expression:'e', expr:'e'};
+const STRF = {grade:'grade', edu:'edu', education:'edu', effort:'effort', interest:'interest', id:'idl', file:'idl'};
+function numTest(expr) {
+  expr = expr.trim(); let m;
+  if ((m = expr.match(/^(-?\d+(?:\.\d+)?)\.\.(-?\d+(?:\.\d+)?)$/))) { const lo = +m[1], hi = +m[2]; return v => v >= lo && v <= hi; }
+  if ((m = expr.match(/^(>=|<=|>|<|=)?\s*(-?\d+(?:\.\d+)?)$/))) {
+    const n = +m[2], op = m[1] || '=';
+    return {'>=': v => v >= n, '<=': v => v <= n, '>': v => v > n, '<': v => v < n, '=': v => v === n}[op];
+  }
+  return null;
+}
+function parseQuery(q) {
+  const groups = [], filters = [];
+  let orNext = false;
+  const re = /(-?)(?:([A-Za-z_]+):(?=\S))?(?:"([^"]*)"|(\S+))/g;
+  let m;
+  while ((m = re.exec(q))) {
+    const neg = m[1] === '-'; let field = m[2] ? m[2].toLowerCase() : null;
+    let phrase = m[3] !== undefined, val = phrase ? m[3] : m[4];
+    if (field) {
+      if (NUMF[field]) {
+        const tests = val.split(',').map(numTest).filter(Boolean);
+        if (tests.length) { filters.push({neg, key: NUMF[field], test: v => tests.some(t => t(v))}); continue; }
+      } else if (STRF[field]) {
+        const vals = val.toLowerCase().split(',').map(s => s.trim()).filter(Boolean);
+        const key = STRF[field];
+        if (vals.length) {
+          filters.push({neg, key, str: true, test: v => { v = String(v).toLowerCase(); return vals.some(x => key === 'grade' || key === 'effort' || key === 'interest' ? v === x : v.includes(x)); }});
+          continue;
+        }
+      }
+      val = field + ':' + val; phrase = false;   // unknown field → plain text
+    }
+    if (!phrase && val === 'OR' && !neg) { orNext = true; continue; }
+    const raw = val.toLowerCase().replace(/[‘’]/g, "'");
+    let t;
+    if (phrase) t = norm(val);
+    else t = raw.replace(/'/g, '').replace(/[^a-z0-9*?]+/g, ' ').trim();
+    if (!t) continue;
+    const isPhrase = phrase || t.includes(' ');
+    const clause = {neg, phrase: isPhrase, t, raw: raw.replace(/[*?"]/g, '')};
+    if (orNext && groups.length) { groups[groups.length - 1].push(clause); orNext = false; } else groups.push([clause]);
+  }
+  return {groups, filters};
+}
+
+// ---------- state ----------
+const DEF = {q:'', iqMin:'', iqMax:'', tMin:'', tMax:'', ageMin:'', ageMax:'', wMin:'', wMax:'', gMin:'', gMax:'',
+  aMin:'', aMax:'', bMin:'', bMax:'', cMin:'', cMax:'', dMin:'', dMax:'', eMin:'', eMax:'',
+  grades:'', edu:'', effort:'', interest:'', fText:true, fComment:true, fId:true, mode:'whole', fuzzy:false,
+  hideEmpty:false, sort:'auto', dir:'asc', page:1, size:'50'};
+const state = {...DEF};
+const GROUPS = ['grades','edu','effort','interest'];
+
+function readHash() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  Object.assign(state, DEF);
+  for (const k of Object.keys(DEF)) {
+    if (!p.has(k)) continue; const v = p.get(k);
+    if (typeof DEF[k] === 'boolean') state[k] = v === '1'; else if (k === 'page') state[k] = Math.max(1, parseInt(v) || 1); else state[k] = v;
+  }
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  for (const k of Object.keys(DEF)) {
+    if (state[k] === DEF[k]) continue;
+    p.set(k, typeof DEF[k] === 'boolean' ? (state[k] ? '1' : '0') : state[k]);
+  }
+  const h = p.toString();
+  history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+}
+
+// ---------- build static UI ----------
+const sortOptions = [['auto','Best match (or IQ)'],['iq','IQ'],['total','Total mark'],['gap','Mark vs IQ-expected'],['abs','Surprise size (|gap|)'],
+  ['a','Response (A)'],['b','Argument (B)'],['c','Evidence (C)'],['d','Structure (D)'],['e','Expression (E)'],
+  ['words','Word count'],['age','Age'],['id','Essay ID'],['file','File name']];
+$('#sortSel').innerHTML = sortOptions.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
+$('#bandChips').innerHTML = BANDS.map(([a, b]) => `<button class="chip" type="button" data-band="${a}-${b}">${a}–${b}</button>`).join('');
+const checks = (id, name, vals) => { $(id).innerHTML = vals.map(v => `<label><input type="checkbox" data-g="${name}" value="${esc(v)}"> ${esc(v)}</label>`).join(''); };
+checks('#gradeChecks', 'grades', GRADES); checks('#eduChecks', 'edu', EDU); checks('#effortChecks', 'effort', LEVELS); checks('#interestChecks', 'interest', LEVELS);
+$('#critGrid').innerHTML = CRIT.map(([k, n, , mx]) => `<span>${n} /${mx}</span><input type="number" data-k="${k}Min" min="0" max="${mx}" placeholder="min"><input type="number" data-k="${k}Max" min="0" max="${mx}" placeholder="max">`).join('');
+const TRIES = ['iq:130..140 grade:A*', 'words:0', 'gap:<-10', 'effort:low iq:>=110', '"social media" -phone', 'tecnology', 'edu:postgrad iq:<90', 'E-7K2QX', 'total:>=45'];
+$('#tries').innerHTML = TRIES.map(t => `<button class="chip" type="button" data-try="${esc(t)}">${esc(t)}</button>`).join('');
+$('#subtitle').textContent = `${N.toLocaleString()} simulated essays, blind-marked out of 50 — search by IQ, ID, text, profile, grade…`;
+
+function syncUI() {
+  $$('[data-k]').forEach(el => { const k = el.dataset.k; if (el.type === 'checkbox') el.checked = !!state[k]; else el.value = state[k]; });
+  for (const g of GROUPS) { const set = new Set(state[g].split(',').filter(Boolean)); $$(`input[data-g="${g}"]`).forEach(el => el.checked = set.has(el.value)); }
+  $('#q').value = state.q;
+  $('#dirBtn').textContent = state.dir === 'asc' ? '↑ low → high' : '↓ high → low';
+  $$('[data-band]').forEach(b => { const [lo, hi] = b.dataset.band.split('-'); b.classList.toggle('on', state.iqMin === lo && state.iqMax === hi); });
+}
+
+// ---------- filtering + search ----------
+function uiPass(r) {
+  const nok = (v, lo, hi) => (lo === '' || v >= +lo) && (hi === '' || v <= +hi);
+  if (!nok(r.iq, state.iqMin, state.iqMax) || !nok(r.total, state.tMin, state.tMax) || !nok(r.age, state.ageMin, state.ageMax)) return false;
+  if (!nok(r.words, state.wMin, state.wMax) || !nok(r.gap, state.gMin, state.gMax)) return false;
+  for (const [k] of CRIT) if (!nok(r[k], state[k + 'Min'], state[k + 'Max'])) return false;
+  if (state.hideEmpty && r.words === 0) return false;
+  if (state.grades && !state.grades.split(',').includes(r.grade)) return false;
+  if (state.edu && !state.edu.split(',').includes(r.edu)) return false;
+  if (state.effort && !state.effort.split(',').includes(r.effort)) return false;
+  if (state.interest && !state.interest.split(',').includes(r.interest)) return false;
+  return true;
+}
+function occ(hay, needle, cap) { let c = 0, p = -1; while (c < cap && (p = hay.indexOf(needle, p + 1)) >= 0) c++; return c; }
+function clauseMap(c, ctx) {
+  const res = new Map();
+  if (c.phrase) {
+    const p = c.t.replace(/[*?]/g, ''); if (!p) return res;
+    if (!c.neg) ctx.phrases.add(p);
+    for (let i = 0; i < N; i++) {
+      const r = R[i]; let s = 0;
+      if (state.fText) s += occ(r.n, p, 5) * 3;
+      if (state.fComment && r.cn.includes(p)) s += 4;
+      if (s) res.set(i, s);
+    }
+    if (state.fId && c.raw.length >= 3) for (let i = 0; i < N; i++) if (R[i].idl.includes(c.raw)) res.set(i, (res.get(i) || 0) + 8);
+    return res;
+  }
+  const add = (idx, w, boost) => {
+    const local = new Map(); let df = 0;
+    for (const word of expand(idx, c.t, state.mode, state.fuzzy)) {
+      if (!c.neg) ctx.words.add(word);
+      const p = idx.vocab.get(word);
+      for (let k = 0; k < p.length; k += 2) local.set(p[k], (local.get(p[k]) || 0) + (1 + Math.log(p[k + 1])) * boost);
+    }
+    df = local.size; const idf = Math.log(1 + N / Math.max(1, df));
+    for (const [d, s] of local) res.set(d, (res.get(d) || 0) + s * idf);
+  };
+  if (state.fText) add(IX.text, 'text', 1);
+  if (state.fComment) add(IX.comment, 'comment', 1.5);
+  if (state.fId && c.raw.replace(/[*?]/g, '').length >= 3) {
+    const needle = c.raw.replace(/[*?]/g, '');
+    for (let i = 0; i < N; i++) if (R[i].idl.includes(needle)) res.set(i, (res.get(i) || 0) + 8);
+  }
+  return res;
+}
+function runSearch() {
+  const parsed = parseQuery(state.q);
+  const ctx = {words: new Set(), phrases: new Set()};
+  const groups = parsed.groups.map(g => g.map(c => ({c, map: clauseMap(c, ctx)})));
+  const hasText = parsed.groups.some(g => g.some(c => !c.neg));
+  const out = [];
+  for (let i = 0; i < N; i++) {
+    const r = R[i];
+    if (!uiPass(r)) continue;
+    let ok = true;
+    for (const f of parsed.filters) { const hit = f.test(r[f.key]); if (f.neg ? hit : !hit) { ok = false; break; } }
+    if (!ok) continue;
+    let score = 0;
+    for (const g of groups) {
+      let gOk = false, best = 0;
+      for (const {c, map} of g) {
+        const hit = map.has(i);
+        if (c.neg) { if (!hit) gOk = true; } else if (hit) { gOk = true; best = Math.max(best, map.get(i)); }
+      }
+      if (!gOk) { ok = false; break; }
+      score += best;
+    }
+    if (ok) out.push({r, score});
+  }
+  return {results: out, ctx, hasText};
+}
+
+// ---------- sorting ----------
+const SORTKEY = {iq: r => r.iq, total: r => r.total, gap: r => r.gap, abs: r => Math.abs(r.gap), a: r => r.a, b: r => r.b, c: r => r.c, d: r => r.d, e: r => r.e,
+  words: r => r.words, age: r => r.age, id: r => r.id, file: r => r.file};
+function sortResults(list, hasText) {
+  const auto = state.sort === 'auto';
+  const useRel = auto && hasText;
+  const key = useRel ? null : SORTKEY[auto ? 'iq' : state.sort];
+  const dir = useRel ? -1 : (state.dir === 'asc' ? 1 : -1);
+  list.sort((x, y) => {
+    let c;
+    if (useRel) c = (x.score - y.score) * dir;
+    else { const a = key(x.r), b = key(y.r); c = (a < b ? -1 : a > b ? 1 : 0) * dir; }
+    if (c) return c;
+    return (x.r.iq - y.r.iq) || (x.r.id < y.r.id ? -1 : 1);
+  });
+}
+
+// ---------- highlighting ----------
+let HL = null;
+function buildHl(ctx) {
+  const parts = [];
+  for (const w of ctx.words) parts.push([...w].join("['’]?"));
+  for (const p of ctx.phrases) parts.push(p.split(' ').join('[^A-Za-z0-9]+'));
+  if (!parts.length) return null;
+  parts.sort((a, b) => b.length - a.length);
+  try { return new RegExp('(?<![A-Za-z0-9])(?:' + parts.slice(0, 300).join('|') + ")(?![A-Za-z0-9])", 'gi'); } catch (e) { return null; }
+}
+function hl(text) {
+  if (!HL || !text) return esc(text || '');
+  let out = '', last = 0, m; HL.lastIndex = 0;
+  while ((m = HL.exec(text))) {
+    if (!m[0]) { HL.lastIndex++; continue; }
+    out += esc(text.slice(last, m.index)) + '<mark>' + esc(m[0]) + '</mark>'; last = m.index + m[0].length;
+  }
+  return out + esc(text.slice(last));
+}
+function snippet(r) {
+  if (!r.text) return '<div class="snip empty">(empty file — nothing was typed)</div>';
+  let start = 0;
+  if (HL) { const m = new RegExp(HL.source, 'i').exec(r.text); if (m) start = Math.max(0, m.index - 90); }
+  let s = r.text.slice(start, start + 260).replace(/\s+/g, ' ');
+  return `<div class="snip">${start > 0 ? '… ' : ''}${hl(s)}${r.text.length > start + 260 ? ' …' : ''}</div>`;
+}
+
+// ---------- rendering ----------
+let CUR = {list: [], ctx: null, hasText: false};
+const median = a => { if (!a.length) return 0; const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+function renderRow(r) {
+  const gapCls = r.gap <= -8 ? 'lo' : r.gap >= 8 ? 'hi' : '';
+  const bars = CRIT.map(([k, n, , mx]) => `<span class="mb" title="${n} ${r[k]}/${mx}">${n[0]}<i><u style="width:${r[k] / mx * 100}%"></u></i>${r[k]}</span>`).join('');
+  return `<article class="res" tabindex="0" data-i="${r.i}">
+    <div class="iqbox"><small>IQ</small><b>${r.iq}</b></div>
+    <div>
+      <div class="line1"><span class="id">${hl(r.id)}</span><span class="grade ${gcls(r.grade)}">${esc(r.grade)}</span><span class="total">${r.total}/50</span>
+        <span class="gap ${gapCls}" title="mark minus median mark of IQ peers (±4)">gap ${fmtGap(r.gap)}</span>
+        <span class="meta">age ${r.age} · ${esc(r.edu)} · effort ${r.effort} · interest ${r.interest} · ${r.words.toLocaleString()} words</span></div>
+      <div class="mini">${bars}</div>
+      <div class="comment">${hl(r.comment)}</div>
+      ${snippet(r)}
+    </div></article>`;
+}
+function renderStats(list) {
+  const t = list.map(x => x.r.total);
+  const k = (v, l) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`;
+  const mean = a => a.length ? a.reduce((s, v) => s + v, 0) / a.length : 0;
+  $('#kpis').innerHTML = list.length
+    ? k(mean(t).toFixed(1), 'mean mark') + k(median(t), 'median mark') + k(mean(list.map(x => x.r.iq)).toFixed(0), 'mean IQ') + k(Math.round(mean(list.map(x => x.r.words))).toLocaleString(), 'mean words')
+    : k('–', 'no results');
+  const cnt = Object.fromEntries(GRADES.map(g => [g, 0])); list.forEach(x => cnt[x.r.grade]++);
+  $('#gbar').innerHTML = list.length ? GRADES.filter(g => cnt[g]).map(g => `<div class="${gcls(g)}" style="flex:${cnt[g]}" title="${g}: ${cnt[g]}">${cnt[g] / list.length > .06 ? g : ''}</div>`).join('') : '';
+  $('#glegend').innerHTML = GRADES.map(g => `<span><i class="${gcls(g)}"></i>${g} ${cnt[g]}</span>`).join('');
+  drawScatter(list);
+}
+function drawScatter(list) {
+  const cv = $('#scatter'), dpr = window.devicePixelRatio || 1;
+  const w = cv.clientWidth, h = cv.clientHeight; if (!w) return;
+  cv.width = w * dpr; cv.height = h * dpr;
+  const g = cv.getContext('2d'); g.scale(dpr, dpr); g.clearRect(0, 0, w, h);
+  const cs = getComputedStyle(document.documentElement);
+  const L = 28, B = 18, T = 6, Rr = 6, pw = w - L - Rr, ph = h - B - T;
+  const X = iq => L + iq / 140 * pw, Y = t => T + ph - t / 50 * ph;
+  g.strokeStyle = cs.getPropertyValue('--line'); g.fillStyle = cs.getPropertyValue('--text3'); g.font = '10px system-ui'; g.lineWidth = 1;
+  for (const t of [0, 10, 20, 30, 40, 50]) { g.beginPath(); g.moveTo(L, Y(t)); g.lineTo(w - Rr, Y(t)); g.stroke(); g.fillText(t, 4, Y(t) + 3); }
+  for (const x of [0, 35, 70, 105, 140]) g.fillText(x, Math.min(X(x) - 6, w - 20), h - 4);
+  const sel = new Set(list.map(x => x.r.i)), all = list.length === N;
+  g.fillStyle = cs.getPropertyValue('--line');
+  if (!all) for (const r of R) { if (!sel.has(r.i)) { g.beginPath(); g.arc(X(r.iq), Y(r.total), 1.6, 0, 6.3); g.fill(); } }
+  g.fillStyle = cs.getPropertyValue('--accent'); g.globalAlpha = all ? .5 : .8;
+  for (const x of list) { g.beginPath(); g.arc(X(x.r.iq), Y(x.r.total), 2.2, 0, 6.3); g.fill(); }
+  g.globalAlpha = 1;
+}
+function renderPager(total, pages) {
+  const p = state.page, b = (l, to, dis) => `<button class="btn" data-page="${to}" ${dis ? 'disabled' : ''}>${l}</button>`;
+  $('#pager').innerHTML = pages <= 1 ? '' : b('« First', 1, p === 1) + b('‹ Prev', p - 1, p === 1) + `<span class="meta">Page ${p} of ${pages}</span>` + b('Next ›', p + 1, p === pages) + b('Last »', pages, p === pages);
+}
+let raf = 0;
+function update() {
+  cancelAnimationFrame(raf);
+  raf = requestAnimationFrame(() => {
+    const {results, ctx, hasText} = runSearch();
+    sortResults(results, hasText);
+    CUR = {list: results, ctx, hasText};
+    HL = buildHl(ctx);
+    const size = +state.size, pages = Math.max(1, Math.ceil(results.length / size));
+    if (state.page > pages) state.page = pages;
+    const slice = results.slice((state.page - 1) * size, state.page * size);
+    $('#count').textContent = `${results.length.toLocaleString()} of ${N.toLocaleString()} essays` + (hasText && state.sort === 'auto' ? ' · best match first' : '');
+    $('#list').innerHTML = slice.length ? slice.map(x => renderRow(x.r)).join('') : '<div class="nores"><b>No essays match.</b><br>Loosen a filter, tick <i>typo-tolerant</i>, or check the Syntax guide.</div>';
+    renderStats(results); renderPager(results.length, pages);
+    syncUI(); writeHash();
+  });
+}
+
+// ---------- viewer ----------
+let vPos = -1;
+function openViewer(pos) {
+  if (pos < 0 || pos >= CUR.list.length) return;
+  vPos = pos; const r = CUR.list[pos].r;
+  $('#vTitle').textContent = `IQ ${r.iq} · ${r.id}  (${pos + 1} of ${CUR.list.length})`;
+  const cb = CRIT.map(([k, n, , mx]) => `<div class="cb"><span>${n}</span><i><u style="width:${r[k] / mx * 100}%"></u></i><b>${r[k]}/${mx}</b></div>`).join('');
+  $('#vBody').innerHTML = `
+    <div class="facts">
+      <div class="fact"><span>File</span><b>${esc(r.file)}</b></div>
+      <div class="fact"><span>Mark</span><b>${r.total}/50 · grade <span class="grade ${gcls(r.grade)}">${esc(r.grade)}</span></b></div>
+      <div class="fact"><span>Expected for this IQ</span><b>${r.exp} (gap ${fmtGap(r.gap)})</b></div>
+      <div class="fact"><span>Profile</span><b>age ${r.age} · ${esc(r.edu)}</b></div>
+      <div class="fact"><span>On the day</span><b>effort ${r.effort} · interest ${r.interest}</b></div>
+      <div class="fact"><span>Length</span><b>${r.words.toLocaleString()} words</b></div>
+    </div>
+    <div class="cbars">${cb}</div>
+    <p class="comment"><b>Judge:</b> ${hl(r.comment)}</p>
+    <pre class="essay ${r.text ? '' : 'emptyfile'}">${r.text ? hl(r.text) : '(empty file — nothing was typed)'}</pre>`;
+  $('#vPrev').disabled = pos === 0; $('#vNext').disabled = pos === CUR.list.length - 1;
+  const dlg = $('#viewer'); if (!dlg.open) dlg.showModal(); $('#vBody').scrollTop = 0;
+}
+const copy = async (txt, btn) => { try { await navigator.clipboard.writeText(txt); const o = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => btn.textContent = o, 1100); } catch (e) { prompt('Copy:', txt); } };
+
+// ---------- export ----------
+function download(name, mime, content) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], {type: mime})); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+const csvEsc = v => { v = String(v ?? ''); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+function exportCsv() {
+  const cols = ['file','id','iq','age','edu','effort','interest','a','b','c','d','e','total','grade','words','exp','gap','comment'];
+  const head = ['file','essay_id','iq','age','education','effort','interest','A_response','B_argument','C_evidence','D_structure','E_expression','total','grade','words','expected_total','gap','judge_comment'];
+  download('iq_essay_results.csv', 'text/csv', head.join(',') + '\n' + CUR.list.map(x => cols.map(c => csvEsc(x.r[c])).join(',')).join('\n') + '\n');
+}
+function exportJson() {
+  download('iq_essay_results.json', 'application/json', JSON.stringify(CUR.list.map(x => { const o = {...x.r}; delete o.n; delete o.cn; delete o.idl; delete o.i; return o; }), null, 1));
+}
+
+// ---------- events ----------
+let qTimer = 0;
+$('#q').addEventListener('input', e => { state.q = e.target.value; state.page = 1; clearTimeout(qTimer); qTimer = setTimeout(update, 120); });
+document.addEventListener('input', e => {
+  const el = e.target; if (el.id === 'q') return;
+  if (el.dataset.k) { const k = el.dataset.k; state[k] = el.type === 'checkbox' ? el.checked : el.value; if (k !== 'page') state.page = 1; update(); }
+});
+document.addEventListener('change', e => {
+  const el = e.target;
+  if (el.dataset.g) { const g = el.dataset.g; state[g] = $$(`input[data-g="${g}"]:checked`).map(x => x.value).join(','); state.page = 1; update(); }
+});
+document.addEventListener('click', e => {
+  const t = e.target.closest('button, .res, code'); if (!t) return;
+  if (t.dataset.band) { const [lo, hi] = t.dataset.band.split('-'); const on = state.iqMin === lo && state.iqMax === hi; state.iqMin = on ? '' : lo; state.iqMax = on ? '' : hi; state.page = 1; update(); }
+  else if (t.dataset.gap) { state.gMin = t.dataset.gap === 'high' ? '8' : ''; state.gMax = t.dataset.gap === 'low' ? '-8' : ''; state.page = 1; update(); }
+  else if (t.dataset.words) { const w = {empty: ['0', '0'], short: ['', '49'], mid: ['50', '500'], long: ['501', '']}[t.dataset.words]; state.wMin = w[0]; state.wMax = w[1]; state.page = 1; update(); }
+  else if (t.dataset.try !== undefined) { state.q = t.dataset.try; state.page = 1; update(); }
+  else if (t.dataset.page) { state.page = +t.dataset.page; update(); scrollTo({top: 0, behavior: 'smooth'}); }
+  else if (t.classList.contains('res')) { const i = +t.dataset.i; openViewer(CUR.list.findIndex(x => x.r.i === i)); }
+  else if (t.tagName === 'CODE' && t.closest('.helpgrid')) { state.q = t.textContent; state.page = 1; $('#help').close(); update(); }
+});
+document.addEventListener('keydown', e => {
+  const tag = (e.target.tagName || '').toLowerCase();
+  if (e.key === '/' && tag !== 'input' && tag !== 'select') { e.preventDefault(); $('#q').focus(); $('#q').select(); return; }
+  if (e.key === 'Enter' && e.target.classList && e.target.classList.contains('res')) { openViewer(CUR.list.findIndex(x => x.r.i === +e.target.dataset.i)); return; }
+  if ($('#viewer').open) { if (e.key === 'ArrowLeft') openViewer(vPos - 1); else if (e.key === 'ArrowRight') openViewer(vPos + 1); }
+});
+$('#dirBtn').onclick = () => { state.dir = state.dir === 'asc' ? 'desc' : 'asc'; if (state.sort === 'auto') state.sort = 'iq'; update(); };
+$('#resetBtn').onclick = () => { const q = state.q; Object.assign(state, DEF, {q}); update(); };
+$('#randBtn').onclick = () => { if (CUR.list.length) openViewer(Math.floor(Math.random() * CUR.list.length)); };
+$('#csvBtn').onclick = exportCsv; $('#jsonBtn').onclick = exportJson;
+$('#helpBtn').onclick = () => $('#help').showModal(); $('#hClose').onclick = () => $('#help').close();
+$('#vClose').onclick = () => $('#viewer').close();
+$('#vPrev').onclick = () => openViewer(vPos - 1); $('#vNext').onclick = () => openViewer(vPos + 1);
+$('#vCopyFile').onclick = e => copy(CUR.list[vPos].r.file, e.target);
+$('#vCopyText').onclick = e => copy(CUR.list[vPos].r.text, e.target);
+$('#filtersToggle').onclick = () => $('#filters').classList.toggle('open');
+['viewer', 'help'].forEach(id => $('#' + id).addEventListener('click', e => { if (e.target.id === id) e.target.close(); }));
+window.addEventListener('resize', () => drawScatter(CUR.list));
+window.addEventListener('hashchange', () => { readHash(); update(); });
+
+readHash(); syncUI(); update();
+window.__essaySearch = {state, run: () => CUR, R};   // handy for debugging in the console
+})();
+</script>
+</body>
+</html>
