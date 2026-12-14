@@ -2,6 +2,10 @@
 
 > **Note:** this repository previously held the Passfield Stores website. That site was replaced by this experiment; it is still in git history (restore from commit `28d0d00`, or `git revert 467408f`).
 
+## 🔎 [**Open the essay search engine**](https://htmlpreview.github.io/?https://github.com/LuckyTudy1/passfieldstores/blob/claude/passfield-stores-website-nbln38/search/essay-search-standalone.html)
+
+Click the link above to search and read all 1,000 essays in your browser: no download or install. (It opens through the free *htmlpreview.github.io* viewer, which just displays this repo's [`essay-search-standalone.html`](search/essay-search-standalone.html); give it a few seconds to load.) Other ways to open it are in [Search the essays](#search-the-essays).
+
 Everything here is **simulated**. No real people, scripts or IQ scores are involved. The experiment asks one question: *if 1,000 imaginary people with IQs from 1 to 140 all sat the same 75-minute essay exam, and every script was marked blind by a strict examiner who knew nothing about them, how closely would marks follow IQ?*
 
 ## The story in one page
@@ -242,6 +246,7 @@ The full table of every essay (ID, IQ, profile, five criterion marks, total, gra
 
 **Three ways to open the search engine**
 
+0. **Click and use (no download):** [open the search engine in your browser](https://htmlpreview.github.io/?https://github.com/LuckyTudy1/passfieldstores/blob/claude/passfield-stores-website-nbln38/search/essay-search-standalone.html). It is shown through the free htmlpreview.github.io viewer; if that service is ever down, use one of the options below.
 1. **Download one file (easiest):** open [`search/essay-search-standalone.html`](search/essay-search-standalone.html) on GitHub, click the **Download raw file** button (the down-arrow icon, top right of the file view), then double-click the downloaded file. It is self-contained and works offline.
 2. **Download the whole repo:** green **Code** button, **Download ZIP**, unzip, open `search/index.html`.
 3. **As a website (GitHub Pages):** if Pages is switched on (repo **Settings → Pages → Deploy from a branch → branch `claude/passfield-stores-website-nbln38`, folder `/ (root)`**), the search runs at <https://luckytudy1.github.io/passfieldstores/>. Viewing `index.html` in GitHub's normal file view only shows its source code, which is why Pages or a download is needed.
